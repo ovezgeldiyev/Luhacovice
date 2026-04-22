@@ -1,0 +1,120 @@
+.webcam {
+  padding: 120px 0;
+  &__inner {
+    &-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 50px;
+      h6 {
+        margin-bottom: 30px;
+      }
+      a {
+        display: flex;
+        align-items: center;
+        color: $main;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-weight: 900;
+        &:hover {
+          opacity: 1;
+          color: $primary;
+          svg {
+            color: $primary;
+          }
+        }
+        span {
+          width: 28px;
+          height: 22px;
+          margin-left: 10px;
+          position: relative;
+          svg {
+            width: 100%;
+            height: 100%;
+            transition: 0.3s ease;
+            color: $main;
+          }
+        }
+      }
+    }
+    &-title {
+      width: calc(100% - 230px);
+    }
+    &-row {
+      display: flex;
+      margin: 0 -15px;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 30px);
+    margin: 15px;
+    background: $white;
+    border: 1px solid #f4ebea;
+    display: flex;
+    flex-direction: column;
+    &__tag {
+      font-size: 15px;
+      line-height: 100%;
+      font-family: $futuraBook;
+      font-weight: 400;
+      padding: 14px 20px;
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: $primary;
+      color: $white;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      z-index: 1;
+    }
+    &__image {
+      width: 100%;
+      position: relative;
+      padding-bottom: 66.6%;
+      display: block;
+      overflow: hidden;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__content {
+      width: 100%;
+      padding: 35px;
+      h3 {
+        font-family: $titleFont;
+        color: $primary;
+        margin-bottom: 20px;
+      }
+      ul {
+        li {
+          display: flex;
+          align-items: flex-start;
+          margin-bottom: 16px;
+          &:last-child {
+            margin: 0;
+          }
+          span {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            margin-right: 16px;
+            img {
+              width: 100%;
+            }
+          }
+          p {
+            width: calc(100% - 48px);
+            font-family: $futuraBook;
+            color: #373737;
+          }
+        }
+      }
+    }
+  }
+}

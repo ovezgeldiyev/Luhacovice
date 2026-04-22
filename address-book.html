@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Adresar</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header dark" id="header">
+      <div class="headerTop">
+        <div class="auto__container">
+          <div class="headerTop__inner">
+            <a href="#">
+              <span>
+                <img src="./images/icons/megaphone.svg" alt="" />
+              </span>
+              <b> aktuality a zajímavosti </b>
+            </a>
+            <hr />
+            <a href="#">
+              <span>
+                <img src="./images/icons/sun.svg" alt="" />
+              </span>
+              <b> aktuální počasí </b>
+            </a>
+            <hr />
+            <a href="#">
+              <span>
+                <img src="./images/icons/camera.svg" alt="" />
+              </span>
+              <b> webkamery </b>
+            </a>
+            <hr />
+            <a href="#"> <b>english</b> </a>
+            <hr />
+            <a href="#"> <b>deutsch</b> </a>
+          </div>
+        </div>
+      </div>
+      <div class="headerSearch" id="searchMenu">
+        <div class="headerSearch__inner">
+          <form action="" class="headerSearch__inner-form">
+            <span id="searchClose"> zavřít </span>
+            <label for="searchInput">Prohledat web:</label>
+            <div class="headerSearch__inner-row">
+              <div class="input">
+                <input
+                  type="text"
+                  placeholder="Hledaný výraz..."
+                  id="searchInput"
+                />
+              </div>
+              <button type="submit" class="button secondary">
+                <span>
+                  <svg>
+                    <use xlink:href="#searchIcon"></use>
+                  </svg>
+                </span>
+                vyhledat
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.png" alt="" />
+          </a>
+          <div class="header__inner-side">
+            <nav class="nav" id="menu">
+              <ul class="nav__inner">
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-1"
+                  >
+                    O Luhačovicích
+                  </button>
+                  <div class="drop dropEvent" id="drop-1">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-back dropClose">
+                          <span>
+                            <svg>
+                              <use xlink:href="#arrow-long"></use>
+                            </svg>
+                          </span>
+                          Back
+                        </div>
+                        <div class="drop__inner-row">
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                            <li>
+                              <a href="#"> Turistika </a>
+                            </li>
+                            <li>
+                              <a href="#"> Sportovní vyžití </a>
+                            </li>
+                            <li>
+                              <a href="#">Výlety do okolí </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Lázně </a>
+                            </li>
+                            <li>
+                              <a href="#"> Kolonáda </a>
+                            </li>
+                            <li>
+                              <a href="#"> Procedury</a>
+                            </li>
+                            <li>
+                              <a href="#">Domy </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#">Prameny </a>
+                            </li>
+                            <ul class="drop__inner-links">
+                              <li>
+                                <a href="#"> Vincentka </a>
+                              </li>
+                              <li>
+                                <a href="#"> Ottovka </a>
+                              </li>
+                              <li>
+                                <a href="#"> Aloiska </a>
+                              </li>
+                              <li>
+                                <a href="#"> Nový jubilejní </a>
+                              </li>
+                            </ul>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-2"
+                  >
+                    Kde se ubytovat
+                  </button>
+                  <div class="drop dropEvent" id="drop-2">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-back dropClose">
+                          <span>
+                            <svg>
+                              <use xlink:href="#arrow-long"></use>
+                            </svg>
+                          </span>
+                          Back
+                        </div>
+                        <div class="drop__inner-row big">
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                            <li>
+                              <a href="#"> Turistika </a>
+                            </li>
+                            <li>
+                              <a href="#"> Sportovní vyžití </a>
+                            </li>
+                            <li>
+                              <a href="#">Výlety do okolí </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Lázně </a>
+                            </li>
+                            <li>
+                              <a href="#"> Kolonáda </a>
+                            </li>
+                            <li>
+                              <a href="#"> Procedury</a>
+                            </li>
+                            <li>
+                              <a href="#">Domy </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                            <li>
+                              <a href="#"> Turistika </a>
+                            </li>
+                            <li>
+                              <a href="#"> Sportovní vyžití </a>
+                            </li>
+                            <li>
+                              <a href="#">Výlety do okolí </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Lázně </a>
+                            </li>
+                            <li>
+                              <a href="#"> Kolonáda </a>
+                            </li>
+                            <li>
+                              <a href="#"> Procedury</a>
+                            </li>
+                            <li>
+                              <a href="#">Domy </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-3"
+                  >
+                    Co dělat a vidět
+                  </button>
+                  <div class="drop dropEvent" id="drop-3">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-back dropClose">
+                          <span>
+                            <svg>
+                              <use xlink:href="#arrow-long"></use>
+                            </svg>
+                          </span>
+                          Back
+                        </div>
+                        <div class="drop__inner-row">
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Co v Luhačovicích </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Prameny </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <a href="#" class="nav__inner-link">Gastronomie </a>
+                </li>
+                <li>
+                  <a href="#" class="nav__inner-link"> Adresář </a>
+                </li>
+              </ul>
+            </nav>
+            <button class="header__inner-search" id="searchBtn">
+              <span>
+                <svg>
+                  <use xlink:href="#searchIcon"></use>
+                </svg>
+              </span>
+            </button>
+            <p class="header__inner-text">MENU</p>
+            <div class="burger" id="menuBtn">
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+    <!-- header end
+  =========================================== -->
+    <main class="main">
+      <!-- address start
+    =========================================== -->
+      <section class="address">
+        <div class="auto__container">
+          <div class="address__inner">
+            <div class="address__inner-title">
+              <h6>Luhačovice.cz | Co dělat a vidět</h6>
+              <h1 class="sm">Adresář firem v Luhačovicích</h1>
+              <p class="big">
+                Lázeňskou péči plnou příjemných procedur se občas hodí doplnit
+                také dobrým jídlem nebo výlety do přírody a okolí. <br /><b>
+                  Kam a co v Luhačovicích,</b
+                >
+                zjistíte během pár minut v našem přehledu akcí. Zajímavá místa a
+                gastrotoulky rychle napoví.
+              </p>
+            </div>
+            <div class="addressForm">
+              <div class="addressForm__row">
+                <div class="addressForm__select">
+                  <select name="" id="">
+                    <option value="Všechny kategorie">Všechny kategorie</option>
+                    <option value="Lorem ipsum dolor">Lorem ipsum dolor</option>
+                    <option value="Lorem ipsum dolor">Lorem ipsum dolor</option>
+                    <option value="Lorem ipsum dolor">Lorem ipsum dolor</option>
+                  </select>
+                </div>
+                <div class="addressForm__input">
+                  <input
+                    type="search"
+                    placeholder="Vyhledávejte v 607 zápisech adresáře..."
+                  />
+                </div>
+              </div>
+              <button type="submit" class="addressForm__button">
+                <span>
+                  <svg>
+                    <use xlink:href="#searchIcon"></use>
+                  </svg>
+                </span>
+                vyhledat v adresáři
+              </button>
+            </div>
+            <div class="address__inner-row">
+              <div class="addressItem">
+                <div class="addressItem__title">
+                  <span>
+                    <img src="./images/address/bellboy.svg" alt="" />
+                  </span>
+                  <h3 class="ex"><a href="#">Ubytování</a></h3>
+                </div>
+                <div class="addressItem__text">
+                  <p>
+                    <span> Lázeňské hotely </span>
+                    |
+                    <span> Hotely </span>
+                    |
+                    <span> Wellness hotely </span>
+                    |
+                    <span> Apartmány </span>
+                    |
+                    <span> Vily </span>
+                    |
+                    <span> Penziony </span>
+                    |
+                    <span> Kempy </span>
+                    |
+                    <span> Ubytování v soukromí </span>
+                    |
+                    <span> Chaty </span>
+                  </p>
+                </div>
+              </div>
+              <div class="addressItem">
+                <div class="addressItem__title">
+                  <span>
+                    <img src="./images/address/restaurant.svg" alt="" />
+                  </span>
+                  <h3 class="ex"><a href="#">Gastronomie</a></h3>
+                </div>
+                <div class="addressItem__text">
+                  <p>
+                    <span> Bary a pivnice</span>
+                    |
+                    <span> Vinárny </span>
+                    |
+                    <span> Restaurace</span>
+                    |
+                    <span> Kavárny a pražírny </span>
+                    |
+                    <span> Pizzerie </span>
+                    |
+                    <span> Hospůdky </span>
+                    |
+                    <span> Rychlé občerstvení </span>
+                  </p>
+                </div>
+              </div>
+              <div class="addressItem">
+                <div class="addressItem__title">
+                  <span>
+                    <img src="./images/address/racket.svg" alt="" />
+                  </span>
+                  <h3 class="ex"><a href="#">Sport a wellness</a></h3>
+                </div>
+                <div class="addressItem__text">
+                  <p>
+                    <span> Bazény a plovárny</span>
+                    |
+                    <span> Tenis </span>
+                    |
+                    <span> Golf a minigolf</span>
+                    |
+                    <span> Sportovní kluby </span>
+                    |
+                    <span> Sportovní centra </span>
+                    |
+                    <span> Kuželky a bowling </span>
+                    |
+                    <span> Ostatní sporty </span>
+                    |
+                    <span> Fitness </span>
+                    |
+                    <span> Rekondice a relaxace </span>
+                    |
+                    <span> Dětská hřiště </span>
+                    |
+                    <span> Masáže </span>
+                    |
+                    <span> Sauny </span>
+                    |
+                    <span> Cyklistika </span>
+                  </p>
+                </div>
+              </div>
+              <div class="addressItem">
+                <div class="addressItem__title">
+                  <span>
+                    <img src="./images/address/cart.svg" alt="" />
+                  </span>
+                  <h3 class="ex"><a href="#">Nakupování</a></h3>
+                </div>
+                <div class="addressItem__text">
+                  <p>
+                    <span>Drogerie</span>
+                    |
+                    <span> Zlatnictví a hodinářství </span>
+                    |
+                    <span>Oděvy a obuv | Pekárny</span>
+                    |
+                    <span>Potraviny a večerky</span>
+                    |
+                    <span> Ostatní obchody</span>
+                    |
+                    <span>Sportovní potřeby </span>
+                    |
+                    <span> Květiny </span>
+                  </p>
+                </div>
+              </div>
+              <div class="addressItem">
+                <div class="addressItem__title">
+                  <span>
+                    <img src="./images/address/wrench.svg" alt="" />
+                  </span>
+                  <h3 class="ex"><a href="#">Služby a řemesla</a></h3>
+                </div>
+                <div class="addressItem__text">
+                  <p>
+                    <span> Ostatní služby</span>
+                    |
+                    <span> Servisy a opravny </span>
+                    |
+                    <span> Bankomaty</span>
+                    |
+                    <span> Advokátní kanceláře</span>
+                    |
+                    <span>Realitní kanceláře </span>
+                    |
+                    <span> Kosmetiky </span>
+                    |
+                    <span> Kadeřnictví </span>
+                    |
+                    <span> Manikúry a pedikúry </span>
+                    |
+                    <span> Stavebnictví </span>
+                    |
+                    <span> Pojišťovny</span>
+                    |
+                    <span> Směnárny </span>
+                  </p>
+                </div>
+              </div>
+              <div class="addressItem">
+                <div class="addressItem__title">
+                  <span>
+                    <img src="./images/address/medicine.svg" alt="" />
+                  </span>
+                  <h3 class="ex"><a href="#">Zdravotnictví</a></h3>
+                </div>
+                <div class="addressItem__text">
+                  <p>
+                    <span> Dětské léčebny </span>
+                    |
+                    <span> Lékárny </span>
+                    |
+                    <span> Lékařské pohotovosti</span>
+                    |
+                    <span>Rehabilitace </span>
+                    |
+                    <span> Veterinární lékaři </span>
+                    |
+                    <span> Lékaři</span>
+                    |
+                    <span>127 </span>
+                    |
+                    <span> 126 </span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="address__inner-foot">
+              <a href="#" class="button light">
+                <span>
+                  <svg>
+                    <use xlink:href="#add"></use>
+                  </svg>
+                </span>
+                vložit zápis do adresáře zdarma
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- address end
+  =========================================== -->
+      <!-- accom start
+    =========================================== -->
+      <section class="accom sm">
+        <div class="auto__container">
+          <div class="accom__inner">
+            <div class="accom__inner-title">
+              <h6>doporučujeme</h6>
+              <h3>Naše tipy v adresáři firem v Luhačovicích</h3>
+            </div>
+            <div class="accom__inner-col">
+              <div class="accomItem">
+                <div class="accomItem__banner light">
+                  <div class="accomItem__tag">náš tip</div>
+                  <div class="accomItem__slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/7.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/2.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-buttons">
+                      <button type="button" class="swiper-button-prev"></button>
+                      <button type="button" class="swiper-button-next"></button>
+                    </div>
+                  </div>
+                </div>
+                <div class="accomItem__content">
+                  <div class="accomItem__info">
+                    <div class="accomItem__title">
+                      <h3 class="ex">
+                        <a href="#"> HOME 4 PEOPLE </a>
+                      </h3>
+                      <p>
+                        Realitní kancelář | Stráň /129, Luhačovice
+                        <a href="#">ukázat na mapě</a>
+                      </p>
+                    </div>
+                    <div class="accomItem__text big">
+                      <p>
+                        Útulná kavárna s krbem přímo u břehu Luhačovické
+                        přehrady, kde si můžete vychutnat praženou kávu z naší
+                        pražírny. Součástí nabídky jsou i limonády z našich
+                        sirupů, dezerty, zmrzlina, pivo a víno...pokračování
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accomItem__side">
+                    <a href="#" class="button secondary">
+                      zobrazit detail
+                      <span>
+                        <svg>
+                          <use xlink:href="#arrow-long"></use>
+                        </svg>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="accomItem">
+                <div class="accomItem__banner">
+                  <div class="accomItem__tag">náš tip</div>
+                  <div class="accomItem__slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/4.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/2.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-buttons">
+                      <button type="button" class="swiper-button-prev"></button>
+                      <button type="button" class="swiper-button-next"></button>
+                    </div>
+                  </div>
+                </div>
+                <div class="accomItem__content">
+                  <div class="accomItem__info">
+                    <div class="accomItem__title">
+                      <h3 class="ex">
+                        <a href="#"> Restaurace Racek </a>
+                      </h3>
+                      <p>
+                        Restaurace | Pozlovice 64, 763 26 Pozlovice |
+                        <a href="#">ukázat na mapě</a>
+                      </p>
+                    </div>
+                    <div class="accomItem__text big">
+                      <p>
+                        Útulná kavárna s krbem přímo u břehu Luhačovické
+                        přehrady, kde si můžete vychutnat praženou kávu z naší
+                        pražírny. Součástí nabídky jsou i limonády z našich
+                        sirupů, dezerty, zmrzlina, pivo a víno...<a href="#"
+                          >pokračování</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accomItem__side">
+                    <a href="#" class="button secondary">
+                      detail
+                      <span>
+                        <svg>
+                          <use xlink:href="#arrow-long"></use>
+                        </svg>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="accomItem">
+                <div class="accomItem__banner">
+                  <div class="accomItem__slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/5.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/2.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-buttons">
+                      <button type="button" class="swiper-button-prev"></button>
+                      <button type="button" class="swiper-button-next"></button>
+                    </div>
+                  </div>
+                </div>
+                <div class="accomItem__content">
+                  <div class="accomItem__info">
+                    <div class="accomItem__title">
+                      <h3 class="ex">
+                        <a href="#">
+                          Restaurace AuGUSTO – Augustiniánský dům
+                        </a>
+                      </h3>
+                      <p>
+                        RRestaurace | Pozlovice 64, 763 26 Pozlovice |
+                        <a href="#">ukázat na mapě</a>
+                      </p>
+                    </div>
+                    <div class="accomItem__text big">
+                      <p>
+                        Restaurace AuGUSTO přináší nejen oblíbené středomořské
+                        pokrmy, ale také se více zaměřuje na tradiční jídla v
+                        moderním pojetí připravovaná z lokálních surovin...<a
+                          href="#"
+                          >pokračování</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accomItem__side">
+                    <a href="#" class="button secondary">
+                      zobrazit detail
+                      <span>
+                        <svg>
+                          <use xlink:href="#arrow-long"></use>
+                        </svg>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- accom end
+  =========================================== -->
+      <!-- banner start
+  =========================================== -->
+      <section class="banner">
+        <div class="auto__container">
+          <div class="banner__inner">
+            <div class="bannerItem">
+              <div class="bannerItem__image">
+                <img loading="lazy" src="./images/banner.png" alt="" />
+              </div>
+              <div class="bannerItem__text">- reklama -</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner end
+=========================================== -->
+
+      <!-- accom start
+    =========================================== -->
+      <section class="accom sm">
+        <div class="auto__container">
+          <div class="accom__inner">
+            <div class="accom__inner-col">
+              <div class="accomItem">
+                <div class="accomItem__banner">
+                  <div class="accomItem__slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/1.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/2.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-buttons">
+                      <button type="button" class="swiper-button-prev"></button>
+                      <button type="button" class="swiper-button-next"></button>
+                    </div>
+                  </div>
+                </div>
+                <div class="accomItem__content">
+                  <div class="accomItem__info">
+                    <div class="accomItem__title">
+                      <h3 class="ex">
+                        <a href="#">
+                          Restaurace AuGUSTO – Augustiniánský dům
+                        </a>
+                      </h3>
+                      <p>
+                        RRestaurace | Pozlovice 64, 763 26 Pozlovice |
+                        <a href="#">ukázat na mapě</a>
+                      </p>
+                    </div>
+                    <div class="accomItem__text big">
+                      <p>
+                        Restaurace AuGUSTO přináší nejen oblíbené středomořské
+                        pokrmy, ale také se více zaměřuje na tradiční jídla v
+                        moderním pojetí připravovaná z lokálních surovin...<a
+                          href="#"
+                          >pokračování</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accomItem__side">
+                    <a href="#" class="button secondary">
+                      zobrazit detail
+                      <span>
+                        <svg>
+                          <use xlink:href="#arrow-long"></use>
+                        </svg>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="accomItem">
+                <div class="accomItem__banner">
+                  <div class="accomItem__tag">náš tip</div>
+                  <div class="accomItem__slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/2.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-buttons">
+                      <button type="button" class="swiper-button-prev"></button>
+                      <button type="button" class="swiper-button-next"></button>
+                    </div>
+                  </div>
+                </div>
+                <div class="accomItem__content">
+                  <div class="accomItem__info">
+                    <div class="accomItem__title">
+                      <h3 class="ex">
+                        <a href="#"> Jamai Cafe U přehrady </a>
+                      </h3>
+                      <p>
+                        Kavárny | Pozlovice 64, 763 26 Pozlovice |
+                        <a href="#">ukázat na mapě</a> <b>online rezervace</b>
+                      </p>
+                    </div>
+                    <div class="accomItem__text big">
+                      <p>
+                        Útulná kavárna s krbem přímo u břehu Luhačovické
+                        přehrady, kde si můžete vychutnat praženou kávu z naší
+                        pražírny. Součástí nabídky jsou i limonády z našich
+                        sirupů, dezerty, zmrzlina, pivo a víno...<a href="#"
+                          >pokračování</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accomItem__side">
+                    <a href="#" class="button secondary">
+                      zobrazit detail
+                      <span>
+                        <svg>
+                          <use xlink:href="#arrow-long"></use>
+                        </svg>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="accomItem">
+                <div class="accomItem__banner">
+                  <div class="accomItem__tag">náš tip</div>
+                  <div class="accomItem__slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/1.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/2.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="accomImage">
+                          <div class="accomImage__inner">
+                            <img
+                              loading="lazy"
+                              src="./images/rooms/3.png"
+                              alt=""
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-buttons">
+                      <button type="button" class="swiper-button-prev"></button>
+                      <button type="button" class="swiper-button-next"></button>
+                    </div>
+                  </div>
+                </div>
+                <div class="accomItem__content">
+                  <div class="accomItem__info">
+                    <div class="accomItem__title">
+                      <h3 class="ex">
+                        <a href="#"> Restaurace Racek </a>
+                      </h3>
+                      <p>
+                        Restaurace | Pozlovice 64, 763 26 Pozlovice |
+                        <a href="#">ukázat na mapě</a>
+                      </p>
+                    </div>
+                    <div class="accomItem__text big">
+                      <p>
+                        Útulná kavárna s krbem přímo u břehu Luhačovické
+                        přehrady, kde si můžete vychutnat praženou kávu z naší
+                        pražírny. Součástí nabídky jsou i limonády z našich
+                        sirupů, dezerty, zmrzlina, pivo a víno...<a href="#"
+                          >pokračování</a
+                        >
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accomItem__side">
+                    <a href="#" class="button secondary">
+                      detail
+                      <span>
+                        <svg>
+                          <use xlink:href="#arrow-long"></use>
+                        </svg>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- accom end
+  =========================================== -->
+      <!-- activity start
+    =========================================== -->
+      <section class="activity">
+        <div class="auto__container">
+          <div class="activity__inner">
+            <div class="activityItem">
+              <div class="activityItem__content">
+                <div class="activityItem__title">
+                  <h2 class="sm">
+                    <span> gastro nabídka týdne </span> <br />
+                    <b> Husí hody 2024</b>
+                  </h2>
+                </div>
+                <a href="#">ukázat jídelní lístek </a>
+              </div>
+              <div class="activityItem__image">
+                <div class="activityItem__image-inner">
+                  <img loading="lazy" src="./images/activity/3.png" alt="" />
+                </div>
+                <a href="#" class="button secondary">
+                  to chci zažít!
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrow-long"></use>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- activity end
+=========================================== -->
+      <!-- rests start
+  =========================================== -->
+      <section class="rests">
+        <div class="auto__container">
+          <div class="rests__inner">
+            <div class="rests__inner-title">
+              <h6>novinky</h6>
+              <h3>Nejnovější zápisy a aktualizace v adresáři</h3>
+            </div>
+            <div class="rests__inner-row">
+              <div class="restsItem">
+                <div class="restsItem__title">
+                  <h3 class="ex">Restaurace U Šímů</h3>
+                  <p>Restaurace | Masarykova 108, Luhačovice</p>
+                </div>
+                <div class="restsItem__content">
+                  <p>
+                    Útulná kavárna s krbem přímo u břehu Luhačovické přehrady,
+                    kde si můžete vychutnat praženou kávu z naší pražírny.
+                    Součástí nabídky jsou i limonády z našich sirupů, dezerty,
+                    zmrzlina, pivo a víno.
+                  </p>
+                </div>
+              </div>
+              <div class="restsItem">
+                <div class="restsItem__title">
+                  <h3 class="ex">Restaurace U Zámku</h3>
+                  <p>Restaurace | Masarykova 108, Luhačovice</p>
+                </div>
+                <div class="restsItem__content">
+                  <p>
+                    Útulná kavárna s krbem přímo u břehu Luhačovické přehrady,
+                    kde si můžete vychutnat praženou kávu z naší pražírny.
+                    Součástí nabídky jsou i limonády z našich sirupů, dezerty,
+                    zmrzlina, pivo a víno.
+                  </p>
+                </div>
+              </div>
+              <div class="restsItem">
+                <div class="restsItem__title">
+                  <h3 class="ex">Marco Polo Café</h3>
+                  <p>Restaurace | Masarykova 108, Luhačovice</p>
+                </div>
+                <div class="restsItem__content">
+                  <p>
+                    Útulná kavárna s krbem přímo u břehu Luhačovické přehrady,
+                    kde si můžete vychutnat praženou kávu z naší pražírny.
+                    Součástí nabídky jsou i limonády z našich sirupů, dezerty,
+                    zmrzlina, pivo a víno.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- rests end
+=========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-logo">
+              <img src="./images/footer-logo.png" alt="" />
+            </div>
+            <div class="footer__inner-row">
+              <div class="footer__inner-col">
+                <a href="#"> O Luhačovicích </a>
+                <a href="#">Co dělat a vidět </a>
+                <a href="#">Gastronomie</a>
+                <a href="#"> Adresář </a>
+                <a href="#">Wellness pobyty </a>
+              </div>
+              <div class="footer__inner-col">
+                <a href="#"> Ubytování</a>
+                <div class="footer__inner-links">
+                  <a href="#"> Hotely</a>
+                  <a href="#"> Apartmány </a>
+                  <a href="#"> Penziony </a>
+                  <a href="#"> Kempy </a>
+                </div>
+              </div>
+              <div class="footer__inner-col">
+                <a href="#"> Počasí </a>
+                <a href="#"> Webkamery </a>
+                <a href="#"> Kontakt </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <div class="copy">
+        <div class="auto__container">
+          <div class="copy__inner">
+            <div class="copy__inner-side">
+              <p>Server provozuje © ZLIN.CZ s.r.o.</p>
+              <div class="copy__inner-links">
+                <a href="#"> Inzerce a reklama </a>
+                <hr />
+                <a href="#"> Mapa stránek </a>
+                <hr />
+                <a href="#"> RSS kanál </a>
+                <hr />
+                <a href="#"> Ochrana osobních údajů a autorského díla </a>
+              </div>
+            </div>
+            <div class="copy__inner-text">
+              <p>Web od Alcedo Media</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer end
+    =========================================== -->
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="arrow-right" viewBox="0 96 960 960">
+        <path
+          d="m480 880.614-42.768-42.153 232.462-232.462H175.386v-59.998h494.308L437.232 313.539 480 271.386 784.614 576 480 880.614Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrow-long" viewBox="0 96 960 960">
+        <path
+          d="m561.923 802.153-42.153-43.384 152.77-152.77H171.924v-59.998H672.54l-152.77-152.77 42.153-43.384L788.076 576 561.923 802.153Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="searchIcon" viewBox="0 96 960 960">
+        <path
+          d="M781.692 919.076 530.461 667.845q-30 24.769-69 38.769t-80.692 14q-102.55 0-173.582-71.014t-71.032-173.537q0-102.524 71.014-173.601 71.014-71.076 173.538-71.076 102.523 0 173.6 71.032T625.384 476q0 42.846-14.385 81.846-14.385 39-38.385 67.846l251.231 251.231-42.153 42.153Zm-400.923-258.46q77.308 0 130.962-53.654Q565.385 553.308 565.385 476q0-77.308-53.654-130.962-53.654-53.654-130.962-53.654-77.308 0-130.962 53.654Q196.154 398.692 196.154 476q0 77.308 53.653 130.962 53.654 53.654 130.962 53.654Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="minus" viewBox="0 96 960 960" fill="currentColor">
+        <path d="M200 616v-80h560v80H200Z" />
+      </symbol>
+      <symbol id="add" viewBox="0 96 960 960" fill="currentColor">
+        <path d="M440 856V616H200v-80h240V296h80v240h240v80H520v240h-80Z" />
+      </symbol>
+      <symbol id="chevronBot" viewBox="0 96 960 960" fill="currentColor">
+        <path d="M480 711 240 471l56-56 184 184 184-184 56 56-240 240Z" />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/swiper.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

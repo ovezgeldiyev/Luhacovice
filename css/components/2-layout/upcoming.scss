@@ -1,0 +1,334 @@
+.upcoming {
+  padding: 120px 0;
+  background-color: #f8f2f0;
+  &.last {
+    padding-top: 0;
+  }
+  &.sm {
+    background-color: transparent;
+  }
+  &.med {
+    padding-top: 60px;
+  }
+  &__inner {
+    h6 {
+      margin-bottom: 30px;
+    }
+    &-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 50px;
+      a {
+        display: flex;
+        align-items: center;
+        color: $main;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-weight: 900;
+        margin-bottom: 4px;
+        &:hover {
+          opacity: 1;
+          color: $primary;
+          svg {
+            color: $primary;
+          }
+        }
+        span {
+          width: 28px;
+          height: 22px;
+          margin-left: 10px;
+          position: relative;
+          svg {
+            width: 100%;
+            height: 100%;
+            transition: 0.3s ease;
+            color: $main;
+          }
+        }
+      }
+    }
+    &-title {
+      width: calc(100% - 280px);
+      &.big {
+        width: 100%;
+        margin-bottom: 35px;
+      }
+      h1, h2  {
+        font-weight: 400;
+        margin-bottom: 30px;
+        color: $primary;
+        &:last-child {
+          margin: 0;
+        }
+        b {
+          font-weight: 700;
+        }
+      }
+      p {
+        font-family: $futuraBook;
+      }
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 30px);
+    margin: 15px;
+    background: $white;
+    border: 1px solid #f4ebea;
+    display: flex;
+    flex-direction: column;
+
+    &__tag {
+      font-size: 15px;
+      line-height: 100%;
+      font-family: $futuraBook;
+      font-weight: 400;
+      padding: 14px 20px;
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: $primary;
+      color: $white;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      z-index: 1;
+      &.active {
+        background-color: $main;
+      }
+      &-wrapper {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        padding: 10px;
+        .upcomingItem {
+          &__tag {
+            position: static;
+            margin: 5px;
+          }
+        }
+      }
+    }
+    &__image {
+      width: 100%;
+      position: relative;
+      padding-bottom: 66.6%;
+      display: block;
+      overflow: hidden;
+      &:hover {
+        opacity: 1;
+        img {
+          transform: scale(1.1);
+        } 
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__content {
+      width: 100%;
+      padding: 35px;
+      h3 {
+        font-family: $titleFont;
+        color: $primary;
+        margin-bottom: 20px;
+        a {
+          &:hover {
+            opacity: 1;
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+          }
+        }
+      }
+      ul {
+        li {
+          display: flex;
+          align-items: flex-start;
+          margin-bottom: 16px;
+          &:last-child {
+            margin: 0;
+          }
+          span {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            margin-right: 16px;
+            img {
+              width: 100%;
+            }
+          }
+          p {
+            width: calc(100% - 48px);
+            font-family: $futuraBook;
+            color: #373737;
+            line-height: 32px;
+          }
+        }
+      }
+    }
+  }
+}
+// 1380px
+@mixin upcoming-xxxlg-xxxxlg {
+  .upcoming {
+    padding: 90px 0 80px;
+    &__inner {
+      &-top {
+        margin-bottom: 35px;
+      }
+      &-row {
+        margin: 0 -10px;
+      }
+    }
+    &Item {
+      margin: 10px;
+      width: calc(33.3% - 20px);
+    }
+  }
+}
+// 1180px
+@mixin upcoming-xlg-xxlg {
+  .upcoming {
+    padding: 70px 0 60px;
+    &__inner {
+      h6 {
+        margin-bottom: 20px;
+      }
+    }
+    &Item {
+      &__content {
+        padding: 20px;
+        ul {
+          li {
+            span {
+              width: 24px;
+              height: 24px;
+              margin-right: 10px;
+            }
+            p {
+              width: calc(100% - 34px);
+              line-height: 24px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin upcoming-md-lg {
+  .upcoming {
+    padding: 50px 0;
+    &.ex {
+      .upcoming {
+        &__inner {
+          padding: 0;
+        }
+      }
+    }
+    &.last {
+      .upcoming {
+        &__inner {
+          padding: 0;
+        }
+      }
+    }
+    &.med {
+      padding-top: 50px;
+      .upcoming {
+        &__inner {
+          padding: 0;
+        }
+      }
+    }
+    &__inner {
+      padding-bottom: 50px;
+      position: relative;
+      &-top {
+        flex-direction: column;
+        align-items: flex-start;
+        a {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+        }
+      }
+      &-title {
+        width: 100%;
+        h6 {
+          margin-bottom: 14px;
+        }
+      }
+      &-row {
+        flex-wrap: wrap;
+      }
+    }
+    &Item {
+      width: calc(50% - 20px);
+    }
+  }
+}
+// 650px
+@mixin upcoming-sm-md-extra {
+  .upcoming {
+    padding: 40px 0;
+    &.med {
+      padding-top: 40px;
+    }
+
+    &__inner {
+      &-top {
+        margin-bottom: 24px;
+        a {
+          font-size: 16px;
+          letter-spacing: 0.02em;
+        }
+      }
+      &-title {
+        &.big {
+          margin-bottom: 24px;
+        }
+        h1, h2 {
+          margin-bottom: 12px;
+        }
+      }
+      &-row {
+        flex-direction: column;
+        margin: 0;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 20px 0;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 540px
+@mixin upcoming-xsm-sm {
+  .upcoming {
+    &Item {
+      &__tag {
+        font-size: 14px;
+        padding: 12px 14px;
+      }
+    }
+  }
+}

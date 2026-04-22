@@ -1,0 +1,83 @@
+html, body {
+  scroll-behavior: smooth;
+}
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+}
+button {
+  outline: none;
+}
+button:focus {
+  outline: none;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba($color: #000, $alpha: 0.2);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba($color: #000, $alpha: 0.3);
+}
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: $mainFont;
+  font-size: 21px;
+  color: $black2;
+  line-height: 32px;
+  font-weight: 400;
+  background: $white;
+  &.active {
+    overflow: hidden;
+  }
+  &.hidden {
+    overflow: hidden;
+  }
+  &.new {
+    overflow: hidden;
+  }
+}
+a {
+  text-decoration: none;
+  opacity: 1;
+  color: $primary;
+  transition: .3s ease;
+  cursor: pointer;
+  &:hover {
+    opacity: .88;
+  }
+}
+.auto__container {
+  position: relative;
+  max-width: 1490px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+

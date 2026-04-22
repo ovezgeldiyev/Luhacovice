@@ -1,0 +1,342 @@
+.offer {
+  padding: 100px 0;
+  &__inner {
+    &-title {
+      margin-bottom: 60px;
+      color: $primary;
+      font-family: $titleFont;
+      h1,
+      h2 {
+        font-weight: 400;
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+        }
+        b {
+          font-weight: 700;
+        }
+      }
+      h6 {
+        margin-bottom: 24px;
+      }
+    }
+    &-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 40px;
+      color: $primary;
+      a {
+        display: flex;
+        align-items: center;
+        color: $main;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-weight: 900;
+        &:hover {
+          opacity: 1;
+          color: $primary;
+          svg {
+            color: $primary;
+          }
+        }
+        span {
+          width: 28px;
+          height: 22px;
+          margin-left: 10px;
+          position: relative;
+          svg {
+            width: 100%;
+            height: 100%;
+            transition: 0.3s ease;
+            color: $main;
+          }
+        }
+      }
+    }
+    &-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin: 0 -15px;
+    }
+    &-col {
+      width: 33.3%;
+      display: flex;
+      flex-direction: column;
+    }
+    &-row {
+      width: 66.6%;
+      display: flex;
+      flex-wrap: wrap;
+      .offerItem {
+        width: calc(50% - 30px);
+        &.big {
+          width: calc(100% - 30px);
+        }
+      }
+    }
+  }
+  &Item {
+    margin: 15px;
+    background-color: #c38b75;
+    display: flex;
+    flex-direction: column;
+    color: $white;
+    position: relative;
+    width: calc(33.3% - 30px);
+    &:hover {
+      opacity: 1;
+      h3 {
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 4px;
+      }
+      .offerItem__image {
+        &::before {
+          opacity: 0;
+        }
+        &::after {
+          opacity: 1;
+        }
+        img {
+          transform: scale(1.1);
+        }
+      }
+    }
+    &.big {
+      width: calc(66.6% - 30px);
+      .offerItem__image {
+        padding-bottom: 48%;
+      }
+    }
+    &.port {
+      width: calc(100% - 30px);
+      height: 100%;
+      .offerItem__image {
+        padding-bottom: 206%;
+      }
+    }
+    &__image {
+      width: 100%;
+      height: 100%;
+      padding-bottom: 100%;
+      position: relative;
+      overflow: hidden;
+      &::before {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 60%;
+        content: "";
+        background: linear-gradient(180deg, #0f0e1c00 0%, #0f0e1c 100%);
+        z-index: 1;
+        transition: 0.3s ease;
+      }
+      &::after {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        content: "";
+        background: #140d45c0;
+        z-index: 1;
+        transition: 0.3s ease;
+        opacity: 0;
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__content {
+      width: 100%;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 44px;
+      z-index: 2;
+    }
+    h3 {
+      font-weight: 900;
+      text-transform: uppercase;
+      text-shadow: 1px 1px 3px rgba(0, 0, 
+      0, 0.25);
+    }
+    p {
+      font-style: italic;
+      font-weight: 300;
+      font-family: $titleFont;
+      margin-bottom: 6px;
+      &.big {
+        font-style: normal;
+      }
+    }
+  }
+}
+// 1380px
+@mixin offer-xxxlg-xxxxlg {
+  .offer {
+    padding: 70px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+      &-row {
+        .offerItem {
+          width: calc(50% - 20px);
+          &.big {
+            width: calc(100% - 20px);
+          }
+        }
+      }
+      &-grid {
+        margin: 0 -10px;
+      }
+    }
+    &Item {
+      width: calc(33.3% - 20px);
+      margin: 10px;
+      &.big {
+        width: calc(66.6% - 20px);
+      }
+      &.port {
+        width: calc(100% - 20px);
+      }
+      &__content {
+        padding: 30px;
+      }
+    }
+  }
+}
+// 930px
+@mixin offer-md-lg {
+  .offer {
+    padding: 50px 0;
+    &__inner {
+      &-title {
+        h1,
+        h2 {
+          margin-bottom: 18px;
+        }
+        h6 {
+          margin-bottom: 14px;
+        }
+      }
+      &-top {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 30px;
+        h2 {
+          margin-bottom: 20px;
+        }
+      }
+      &-content {
+        flex-direction: column;
+        align-items: center;
+      }
+      &-title {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+    }
+    &Item {
+      &__content {
+        padding: 20px;
+      }
+    }
+  }
+}
+// 750px
+@mixin offer-sm-md {
+  .offer {
+    &__inner {
+      &-top {
+        a {
+          font-size: 16px;
+          letter-spacing: 0.02em;
+          span {
+            width: 22px;
+            height: 18px;
+            margin-left: 8px;
+          }
+        }
+      }
+      &-row {
+        width: 100%;
+      }
+      &-col {
+        display: none;
+      }
+    }
+    &Item {
+      width: calc(50% - 20px);
+      margin: 10px;
+      &.mobRem {
+        display: none;
+      }
+      &.mobFirst {
+        order: -1;
+      }
+      &.big {
+        width: calc(100% - 20px);
+      }
+    }
+  }
+}
+// 540px
+@mixin offer-xsm-sm {
+  .offer {
+    padding: 40px 0;
+    &__inner {
+      &-top {
+        margin-bottom: 20px;
+        a {
+          font-size: 12px;
+          letter-spacing: 0.01em;
+          span {
+            width: 20px;
+          }
+        }
+        h2 {
+          margin-bottom: 14px;
+        }
+      }
+      &-title {
+        margin-bottom: 24px;
+      }
+      &-grid {
+        margin: 0 -6px;
+      }
+      &-row {
+        .offerItem {
+          width: calc(50% - 12px);
+          &.big {
+            width: calc(100% - 12px);
+          }
+        }
+      }
+    }
+    &Item {
+      margin: 6px;
+      width: calc(50% - 12px);
+      &.big {
+        width: calc(100% - 12px);
+      }
+      &__content {
+        padding: 14px;
+      }
+    }
+  }
+}

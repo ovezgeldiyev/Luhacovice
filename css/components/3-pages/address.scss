@@ -1,0 +1,383 @@
+.address {
+  padding: 120px 0 60px;
+  &__inner {
+    &-title {
+      margin-bottom: 60px;
+      text-align: center;
+      h1,
+      h2 {
+        color: $primary;
+        margin-bottom: 24px;
+        &:last-child {
+          margin: 0;
+        }
+        span {
+          font-weight: 400;
+        }
+        b {
+          font-weight: 700;
+        }
+      }
+      h6 {
+        margin-bottom: 25px;
+      }
+      p {
+        font-family: $futuraBook;
+        b {
+          font-family: $futuraDemi;
+        }
+      }
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+    }
+    &-foot {
+      padding-top: 15px;
+      display: flex;
+      .button {
+        width: 100%;
+        font-size: 16px;
+        border: 1px solid #f4ebea;
+        span {
+          width: 16px;
+          height: 16px;
+          margin: 0 10px 0 0;
+        }
+      }
+    }
+  }
+  &Item {
+    width: calc(33.3% - 30px);
+    background-color: #f8f2f0;
+    padding: 40px;
+    margin: 15px;
+    min-height: 420px;
+    &__title {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      span {
+        width: 44px;
+        height: 44px;
+        display: flex;
+        margin-right: 16px;
+        img {
+          width: 100%;
+        }
+      }
+      h3 {
+        width: calc(100% - 60px);
+        font-weight: 700;
+        text-decoration: underline;
+        color: $primary;
+        font-family: $titleFont;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+    }
+    &__text {
+      p {
+        font-size: 23px;
+        line-height: 195%;
+        font-family: $futuraBook;
+        span {
+          color: $primary;
+        }
+      }
+    }
+  }
+  &Form {
+    display: flex;
+    border: 1px solid #e3e3e3;
+    margin-bottom: 60px;
+    &__row {
+      display: flex;
+      width: 70%;
+    }
+    &__select {
+      width: 280px;
+      display: flex;
+      position: relative;
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 35px;
+        width: 10px;
+        height: 10px;
+        content: "";
+        border-top: 2px solid $primary;
+        border-right: 2px solid $primary;
+        transform: translate(-50%, -70%) rotate(135deg);
+      }
+      &::after {
+        width: 1px;
+        height: 55%;
+        content: "";
+        background-color: #e3e3e3;
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+      }
+      select {
+        font-size: 21px;
+        width: 100%;
+        padding: 40px 40px 40px 60px;
+        font-family: $futuraBook;
+        color: #363636;
+        -webkit-appearance: none;
+      }
+    }
+    &__input {
+      width: calc(100% - 280px);
+      display: flex;
+      input {
+        width: 100%;
+        font-size: 21px;
+        padding: 40px;
+        font-family: $futuraBook;
+        color: #363636;
+      }
+    }
+    &__button {
+      width: 30%;
+      background-color: $primary;
+      cursor: pointer;
+      transition: 0.3s ease;
+      padding: 40px;
+      font-family: $futuraDemi;
+      color: #363636;
+      font-size: 19px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: $white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      &:hover {
+        background-color: $main;
+      }
+      span {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        margin-right: 10px;
+        svg {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+}
+// 1380px
+@mixin address-xxxlg-xxxxlg {
+  .address {
+    padding: 90px 0 50px;
+    &__inner {
+      &-title {
+        margin-bottom: 50px;
+      }
+      &-row {
+        margin: 0 -10px;
+      }
+    }
+    &Form {
+      margin-bottom: 50px;
+    }
+    &Item {
+      margin: 10px;
+      width: calc(33.3% - 20px);
+      padding: 30px;
+    }
+  }
+}
+// 1180px
+@mixin address-xlg-xxlg {
+  .address {
+    padding: 60px 0 40px;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+      &-foot {
+        .button {
+          padding: 20px;
+          &.light {
+            padding: 18px;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+    &Form {
+      margin-bottom: 40px;
+      &__select {
+        width: 210px;
+        &::before {
+          left: 25px;
+          width: 8px;
+          height: 8px;
+        }
+        select {
+          padding: 20px 20px 20px 40px;
+          font-size: 18px;
+        }
+      }
+      &__input {
+        width: calc(100% - 210px);
+        input {
+          padding: 20px;
+          font-size: 18px;
+        }
+      }
+      &__button {
+        padding: 25px 10px;
+        font-size: 16px;
+      }
+    }
+    &Item {
+      margin: 10px;
+      padding: 24px;
+      min-height: 380px;
+      h3 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 18px;
+        line-height: 170%;
+      }
+    }
+  }
+}
+// 930px
+@mixin address-md-lg {
+  .address {
+    padding: 50px 0 30px;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+    }
+    &Form {
+      margin-bottom: 30px;
+      &__button {
+        font-size: 14px;
+        span {
+          width: 18px;
+          height: 18px;
+          margin-right: 8px;
+        }
+      }
+    }
+    &Item {
+      width: calc(50% - 20px);
+      min-height: 300px;
+    }
+  }
+}
+// 750px
+@mixin address-sm-md {
+  .address {
+    &Form {
+      flex-wrap: wrap;
+      &__row {
+        width: 100%;
+      }
+      &__button {
+        font-size: 16px;
+        width: 100%;
+      }
+    }
+  }
+}
+// 650px
+@mixin address-sm-md-extra {
+  .address {
+    &__inner {
+      &-row {
+        flex-direction: column;
+        margin: 0;
+      }
+      &-foot {
+        padding-top: 24px;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 15px 0;
+      min-height: 260px;
+      &:last-child {
+        margin: 0;
+      }
+      &__title {
+        margin-bottom: 14px;
+      }
+    }
+  }
+}
+// 540px
+@mixin address-xsm-sm {
+  .address {
+    padding: 50px 0 20px;
+    &__inner {
+      &-title {
+        margin-bottom: 24px;
+        h6 {
+          margin-bottom: 12px;
+        }
+        h1 {
+          margin-bottom: 16px;
+        }
+      }
+      &-foot {
+        .button {
+          padding: 16px;
+          font-size: 13px;
+          span {
+            width: 15px;
+            height: 15px;
+            margin-right: 8px;
+          }
+        }
+      }
+    }
+    &Item {
+      padding: 20px;
+    }
+    &Form {
+      flex-direction: column;
+      &__row {
+        flex-direction: column;
+      }
+      &__select {
+        width: 100%;
+        border-bottom: 1px solid #e3e3e3;
+        &::after {
+          display: none;
+        }
+        &::before {
+          left: unset;
+          right: 18px;
+        }
+        select {
+          padding: 20px 30px 20px 20px;
+          font-size: 16px;
+        }
+      }
+      &__input {
+        width: 100%;
+        input {
+          font-size: 16px;
+        }
+      }
+      &__button {
+        font-size: 16px;
+        width: 100%;
+        padding: 20px;
+      }
+    }
+  }
+}

@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Ubytovani_rozcestnik</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="headerTop">
+        <div class="auto__container">
+          <div class="headerTop__inner">
+            <a href="#">
+              <span>
+                <img src="./images/icons/megaphone.svg" alt="" />
+              </span>
+              <b> aktuality a zajímavosti </b>
+            </a>
+            <hr />
+            <a href="#">
+              <span>
+                <img src="./images/icons/sun.svg" alt="" />
+              </span>
+              <b> aktuální počasí </b>
+            </a>
+            <hr />
+            <a href="#">
+              <span>
+                <img src="./images/icons/camera.svg" alt="" />
+              </span>
+              <b> webkamery </b>
+            </a>
+            <hr />
+            <a href="#"> <b>english</b> </a>
+            <hr />
+            <a href="#"> <b>deutsch</b> </a>
+          </div>
+        </div>
+      </div>
+      <div class="headerSearch" id="searchMenu">
+        <div class="headerSearch__inner">
+          <form action="" class="headerSearch__inner-form">
+            <span id="searchClose"> zavřít </span>
+            <label for="searchInput">Prohledat web:</label>
+            <div class="headerSearch__inner-row">
+              <div class="input">
+                <input
+                  type="text"
+                  placeholder="Hledaný výraz..."
+                  id="searchInput"
+                />
+              </div>
+              <button type="submit" class="button secondary">
+                <span>
+                  <svg>
+                    <use xlink:href="#searchIcon"></use>
+                  </svg>
+                </span>
+                vyhledat
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.png" alt="" />
+          </a>
+          <div class="header__inner-side">
+            <nav class="nav" id="menu">
+              <ul class="nav__inner">
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-1"
+                  >
+                    O Luhačovicích
+                  </button>
+                  <div class="drop dropEvent" id="drop-1">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-back dropClose">
+                          <span>
+                            <svg>
+                              <use xlink:href="#arrow-long"></use>
+                            </svg>
+                          </span>
+                          Back
+                        </div>
+                        <div class="drop__inner-row">
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                            <li>
+                              <a href="#"> Turistika </a>
+                            </li>
+                            <li>
+                              <a href="#"> Sportovní vyžití </a>
+                            </li>
+                            <li>
+                              <a href="#">Výlety do okolí </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Lázně </a>
+                            </li>
+                            <li>
+                              <a href="#"> Kolonáda </a>
+                            </li>
+                            <li>
+                              <a href="#"> Procedury</a>
+                            </li>
+                            <li>
+                              <a href="#">Domy </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#">Prameny </a>
+                            </li>
+                            <ul class="drop__inner-links">
+                              <li>
+                                <a href="#"> Vincentka </a>
+                              </li>
+                              <li>
+                                <a href="#"> Ottovka </a>
+                              </li>
+                              <li>
+                                <a href="#"> Aloiska </a>
+                              </li>
+                              <li>
+                                <a href="#"> Nový jubilejní </a>
+                              </li>
+                            </ul>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-2"
+                  >
+                    Kde se ubytovat
+                  </button>
+                  <div class="drop dropEvent" id="drop-2">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-back dropClose">
+                          <span>
+                            <svg>
+                              <use xlink:href="#arrow-long"></use>
+                            </svg>
+                          </span>
+                          Back
+                        </div>
+                        <div class="drop__inner-row big">
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                            <li>
+                              <a href="#"> Turistika </a>
+                            </li>
+                            <li>
+                              <a href="#"> Sportovní vyžití </a>
+                            </li>
+                            <li>
+                              <a href="#">Výlety do okolí </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Lázně </a>
+                            </li>
+                            <li>
+                              <a href="#"> Kolonáda </a>
+                            </li>
+                            <li>
+                              <a href="#"> Procedury</a>
+                            </li>
+                            <li>
+                              <a href="#">Domy </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                            <li>
+                              <a href="#"> Turistika </a>
+                            </li>
+                            <li>
+                              <a href="#"> Sportovní vyžití </a>
+                            </li>
+                            <li>
+                              <a href="#">Výlety do okolí </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Lázně </a>
+                            </li>
+                            <li>
+                              <a href="#"> Kolonáda </a>
+                            </li>
+                            <li>
+                              <a href="#"> Procedury</a>
+                            </li>
+                            <li>
+                              <a href="#">Domy </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-3"
+                  >
+                    Co dělat a vidět
+                  </button>
+                  <div class="drop dropEvent" id="drop-3">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-back dropClose">
+                          <span>
+                            <svg>
+                              <use xlink:href="#arrow-long"></use>
+                            </svg>
+                          </span>
+                          Back
+                        </div>
+                        <div class="drop__inner-row">
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Zajímavá místa </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Co v Luhačovicích </a>
+                            </li>
+                          </ul>
+                          <ul class="drop__inner-col">
+                            <li>
+                              <a href="#"> Prameny </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <a href="#" class="nav__inner-link">Gastronomie </a>
+                </li>
+                <li>
+                  <a href="#" class="nav__inner-link"> Adresář </a>
+                </li>
+              </ul>
+            </nav>
+            <button class="header__inner-search" id="searchBtn">
+              <span>
+                <svg>
+                  <use xlink:href="#searchIcon"></use>
+                </svg>
+              </span>
+            </button>
+            <p class="header__inner-text">MENU</p>
+            <div class="burger" id="menuBtn">
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+    <!-- header end
+    =========================================== -->
+    <main class="main sm">
+      <!-- hero start
+    =========================================== -->
+      <section class="hero">
+        <div class="hero__bg">
+          <img src="./images/hero/2.png" alt="" />
+        </div>
+        <div class="auto__container">
+          <div class="hero__inner">
+            <div class="hero__inner-title sm">
+              <h6>rezervujte si ideální ubytování</h6>
+              <h1><b>Ubytování</b> v Luhačovicích</h1>
+              <h2 class="sm">Skvělé místo pro vaše zdraví, relax i zážitky</h2>
+            </div>
+            <form method="" class="HeroCalendar">
+              <div class="HeroCalendar__top">
+                <div class="HeroCalendar__title">
+                  <span>
+                    <img src="./images/hero/icons/bellboy.svg" alt="" />
+                  </span>
+                  Ubytování
+                </div>
+                <a href="#" class="HeroCalendar__nav">
+                  <span>
+                    <img src="./images/hero/icons/hand.svg" alt="" />
+                  </span>
+                  wellness pobyty
+                </a>
+              </div>
+              <div class="HeroCalendar__inner">
+                <div class="HeroCalendar__items">
+                  <div class="HeroCalendar__item">
+                    <input id="checkin" placeholder="Datum příjezdu" />
+                  </div>
+                  <div class="HeroCalendar__item">
+                    <input id="checkout" placeholder="Datum odjezdu" />
+                  </div>
+                  <div class="HeroCalendar__dropdown">
+                    <div class="HeroCalendar__dropdown-title">
+                      <input
+                        type="text"
+                        value="2 dospělí 0 dětí 1 pokoj"
+                        id="total"
+                      />
+                    </div>
+                    <div class="HeroCalendar__dropdown-content">
+                      <p>počet osob a pokoje</p>
+                      <div class="HeroCalendar__dropdown-item">
+                        <div class="HeroCalendar__dropdown-item-text">
+                          <input type="text" value="2" name="" id="adults" />
+                          dospělí
+                        </div>
+                        <div class="HeroCalendar__dropdown-item-input">
+                          <button type="button" class="btn minus">
+                            <svg>
+                              <use xlink:href="#minus"></use>
+                            </svg>
+                          </button>
+                          <button type="button" class="btn plus">
+                            <svg>
+                              <use xlink:href="#add"></use>
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                      <div class="HeroCalendar__dropdown-item">
+                        <div class="HeroCalendar__dropdown-item-text">
+                          <input type="text" value="0" name="" id="children" />
+                          dětí do 12 let
+                        </div>
+                        <div class="HeroCalendar__dropdown-item-input">
+                          <button type="button" class="btn minus">
+                            <svg>
+                              <use xlink:href="#minus"></use>
+                            </svg>
+                          </button>
+                          <button type="button" class="btn plus">
+                            <svg>
+                              <use xlink:href="#add"></use>
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                      <div class="HeroCalendar__dropdown-item">
+                        <div class="HeroCalendar__dropdown-item-text">
+                          <input type="text" value="0" name="" id="baby" />
+                          dětí do 3 let
+                        </div>
+                        <div class="HeroCalendar__dropdown-item-input">
+                          <button type="button" class="btn minus">
+                            <svg>
+                              <use xlink:href="#minus"></use>
+                            </svg>
+                          </button>
+                          <button type="button" class="btn plus">
+                            <svg>
+                              <use xlink:href="#add"></use>
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                      <div class="HeroCalendar__dropdown-item">
+                        <div class="HeroCalendar__dropdown-item-text">
+                          <input type="text" value="1" name="" id="room" />
+                          pokoj
+                        </div>
+                        <div class="HeroCalendar__dropdown-item-input">
+                          <button type="button" class="btn minus">
+                            <svg>
+                              <use xlink:href="#minus"></use>
+                            </svg>
+                          </button>
+                          <button type="button" class="btn plus">
+                            <svg>
+                              <use xlink:href="#add"></use>
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                      <button type="button" class="button primary">
+                        Hotovo
+                      </button>
+                    </div>
+                  </div>
+                  <div
+                    class="HeroCalendar__filter modallBtn"
+                    data-tab="#modal-1"
+                  >
+                    <span>
+                      <img src="./images/hero/icons/filter.svg" alt="" />
+                    </span>
+                    <p>Možnosti ubytování</p>
+                  </div>
+                  <button type="submit" class="HeroCalendar__button">
+                    <span>
+                      <svg>
+                        <use xlink:href="#searchIcon"></use>
+                      </svg>
+                    </span>
+                    vyhledat ubytování
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- hero end
+    =========================================== -->
+      <div class="modall" id="modal-1">
+        <div class="modall__inner">
+          <form class="filter">
+            <div class="filter__head">
+              <p>Filtrovat ubytování</p>
+              <div class="filter__close modallClose" data-modal="modal-1">
+                <b>x</b> zavřít okno
+              </div>
+            </div>
+            <div class="filter__body">
+              <div class="filterContent">
+                <div class="filterContent__title">Cena za jednotku/noc</div>
+                <div class="sliders_control">
+                  <div id="slider-track"></div>
+                  <div id="from-thumb" class="thumb" data-value="530"></div>
+                  <div id="to-thumb" class="thumb" data-value="3250"></div>
+                </div>
+                <div class="filterContent__info">
+                  <p>
+                    <input
+                      class="form_control_container__time__input"
+                      type="number"
+                      id="fromInput"
+                      value="530"
+                      min="0"
+                      max="5800"
+                    />
+                    <span> Kč </span>
+                  </p>
+                  <p>
+                    <input
+                      class="form_control_container__time__input"
+                      type="number"
+                      id="toInput"
+                      value="3250"
+                      min="0"
+                      max="5800"
+                    />
+                    <span> Kč </span>
+                  </p>
+                </div>
+              </div>
+              <div class="filterContent">
+                <div class="filterContent__title">Typ ubytování</div>
+                <div class="filterContent__row">
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" checked />
+                      <span></span>
+                    </div>
+                    <p>Hotel 5*</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Hotel 4*</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Hotel 3*</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Penzion</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Apartmán</p>
+                  </label>
+                </div>
+              </div>
+              <div class="filterContent">
+                <div class="filterContent__title">Vybavení a možnosti</div>
+                <div class="filterContent__row">
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" checked />
+                      <span></span>
+                    </div>
+                    <p>Internet</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Kouření povoleno</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Vhodné pro děti</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Centrum do 500m</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Bazén</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Wellness</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Kuchyně</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Balkon/terasa</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Možnost grilování</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Parkování</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Pračka</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Televize</p>
+                  </label>
+                  <label class="check">
+                    <div class="check__box">
+                      <input type="checkbox" />
+                      <span></span>
+                    </div>
+                    <p>Domácí zvíře</p>
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="filter__foot">
+              <button type="button" class="button solid">
+                zrušit všechny filtry
+              </button>
+              <button type="submit" class="button primary">
+                zobrazit výsledky
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <!-- rooms start
+    =========================================== -->
+      <section class="rooms">
+        <div class="auto__container">
+          <div class="rooms__inner">
+            <div class="rooms__inner-top">
+              <div class="rooms__inner-title">
+                <h6>nejoblíbenější ubytování v luhačovicích a okolí</h6>
+                <h2 class="big">
+                  <b>Vybrané ubytování</b> <br />
+                  v Luhačovicích
+                </h2>
+              </div>
+              <div class="rooms__inner-text">
+                <p class="big">
+                  Rezervujte na Luhačovice.cz – <br />
+                  cena přímo od ubytovatele, bez prostředníků, <br />
+                  pouze pečlivě vybraný výběr ubytování v Luhačovicích.
+                </p>
+              </div>
+            </div>
+            <div class="rooms__inner-row">
+              <div class="roomsItem">
+                <div class="roomsItem__image">
+                  <div class="roomsItem__tag">hotel ***s</div>
+                  <img loading="lazy" src="./images/rooms/1.png" alt="" />
+                </div>
+                <div class="roomsItem__content">
+                  <h3 class="ex">
+                    <a href="#">Wellness & Spa Hotel Augustiánský dům</a>
+                  </h3>
+                  <p>od 4560 Kč za noc pro dva</p>
+                  <a href="#" class="button secondary">
+                    ukázat ubytování
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrow-long"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="roomsItem">
+                <div class="roomsItem__image">
+                  <div class="roomsItem__tag">hotel ***s</div>
+                  <img loading="lazy" src="./images/rooms/2.png" alt="" />
+                </div>
+                <div class="roomsItem__content">
+                  <h3 class="ex">
+                    <a href="#"> Wellness & Spa Hotel Alexandria </a>
+                  </h3>
+                  <p>od 2100 Kč za noc pro dva</p>
+                  <a href="#" class="button secondary">
+                    ukázat ubytování
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrow-long"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="roomsItem">
+                <div class="roomsItem__image">
+                  <div class="roomsItem__tag">apartmán</div>
+                  <img loading="lazy" src="./images/rooms/3.png" alt="" />
+                </div>
+                <div class="roomsItem__content">
+                  <h3 class="ex">
+                    <a href="#"> Apartmán Frýda </a>
+                  </h3>
+                  <p>od 1450 Kč za noc pro dva</p>
+                  <a href="#" class="button secondary">
+                    ukázat ubytování
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrow-long"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="rooms__inner-foot">
+              <a href="#" class="button secondary">
+                ukázat všechno ubytování v luhačovicích
+                <span>
+                  <svg>
+                    <use xlink:href="#arrow-long"></use>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- rooms end
+=========================================== -->
+      <!-- activity start
+=========================================== -->
+      <section class="activity">
+        <div class="auto__container">
+          <div class="activity__inner">
+            <div class="activityItem">
+              <div class="activityItem__content">
+                <h2 class="sm">
+                  <span> Luxusní relax v hotelu </span>
+                  <br />
+                  <b> Augustiánský dům </b>
+                </h2>
+                <a href="#"> rezervujte přímo za nejlepší cenu </a>
+              </div>
+              <div class="activityItem__image">
+                <div class="activityItem__image-inner">
+                  <img loading="lazy" src="./images/activity/1.png" alt="" />
+                </div>
+                <a href="#" class="button light">
+                  to chci zažít!
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrow-long"></use>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- activity end
+  =========================================== -->
+      <!-- offer start
+    =========================================== -->
+      <section class="offer">
+        <div class="auto__container">
+          <div class="offer__inner">
+            <div class="offer__inner-title">
+              <div class="offer__inner-title">
+                <h6>inspirujte se</h6>
+                <h2 class="big">Ubytování<b> podle tématu</b></h2>
+              </div>
+            </div>
+            <div class="offer__inner-grid">
+              <a href="#" class="offerItem">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/14.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">s bazénem</h3>
+                </div>
+              </a>
+              <a href="#" class="offerItem big">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/15.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">s dětmi</h3>
+                </div>
+              </a>
+              <a href="#" class="offerItem big mobRem">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/3.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">wellness pobyty</h3>
+                </div>
+              </a>
+              <a href="#" class="offerItem mobFirst">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/16.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">Pro seniory</h3>
+                </div>
+              </a>
+              <a href="#" class="offerItem mobRem">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/17.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">all-inclusive</h3>
+                </div>
+              </a>
+              <a href="#" class="offerItem">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/18.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">Romantika</h3>
+                </div>
+              </a>
+              <a href="#" class="offerItem">
+                <div class="offerItem__image">
+                  <img loading="lazy" src="./images/offer/19.png" alt="" />
+                </div>
+                <div class="offerItem__content">
+                  <h3 class="sm">léčebné pobyty</h3>
+                  <p class="big">(hrazené pojišťovnou)</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- offer end
+=========================================== -->
+      <!-- article start
+    =========================================== -->
+      <section class="article sm">
+        <div class="auto__container">
+          <div class="article__inner">
+            <div class="article__inner-text">
+              <h2>
+                Ubytování v Luhačovicích: Průvodce nejlepšími možnostmi pro
+                lázeňský pobyt <br />
+                <span> (h2 article)</span>
+              </h2>
+              <p>
+                Luhačovice, lázeňské město v srdci Moravy, nabízí návštěvníkům
+                širokou škálu ubytovacích možností. Od luxusních hotelů až po
+                útulné penziony a soukromé apartmány, každý zde najde ideální
+                zázemí pro svůj pobyt. <br />
+                <br />
+                Vybrat si lze z více než 50 ubytovacích zařízení různých
+                kategorií a cenových relací. Hotely v centru města poskytují
+                pohodlí a snadný přístup k lázeňským procedurám. Pro ty, kteří
+                hledají klidnější prostředí, jsou k dispozici penziony v
+                okolních lesích.
+                <br /><br />
+                Mnoho ubytovacích zařízení v Luhačovicích nabízí balíčky
+                zahrnující lázeňské procedury a wellness služby. Rezervace
+                ubytování je možná online nebo telefonicky přímo u vybraného
+                zařízení.
+              </p>
+              <h3>
+                Přehled ubytování v Luhačovicích <br />
+                <span>(h3 article)</span>
+              </h3>
+              <p>
+                Luhačovice nabízí širokou škálu ubytovacích možností pro různé
+                preference a rozpočty návštěvníků. Od luxusních hotelů po útulné
+                penziony a apartmány, každý si zde najde to své.
+              </p>
+              <h3>Hotely a penziony</h3>
+              <p>
+                Luhačovice se pyšní řadou kvalitních hotelů a penzionů. Mnoho z
+                nich se nachází v centru města, blízko lázeňské kolonády a
+                parků. Hotely často nabízejí vlastní restaurace, wellness centra
+                a konferenční prostory.
+              </p>
+              <h4>Populární hotely (h4 article):</h4>
+              <ul>
+                <li>
+                  <a href="#">Hotel Alexandria</a>
+                </li>
+                <li>
+                  <a href="#">Hotel Jurkovičův dům</a>
+                </li>
+                <li>
+                  <a href="#">Hotel Palace</a>
+                </li>
+              </ul>
+              <p>
+                Penziony poskytují útulnější a domáčtější atmosféru. Jsou
+                ideální volbou pro ty, kteří hledají klidnější prostředí.
+                Většina penzionů nabízí snídaně a některé i večeře.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- article end
+=========================================== -->
+      <!-- banner start
+    =========================================== -->
+      <section class="banner">
+        <div class="auto__container">
+          <div class="banner__inner">
+            <div class="bannerItem">
+              <div class="bannerItem__image">
+                <img loading="lazy" src="./images/banner.png" alt="" />
+              </div>
+              <div class="bannerItem__text">- reklama -</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner end
+=========================================== -->
+      <!-- article start
+    =========================================== -->
+      <section class="article ex">
+        <div class="auto__container">
+          <div class="article__inner">
+            <div class="article__inner-text">
+              <h3>Apartmány</h3>
+              <p>
+                Pro návštěvníky preferující více soukromí a flexibility jsou k
+                dispozici apartmány. Ty se nacházejí jak v centru, tak v
+                okrajových částech města. Apartmány jsou vybaveny kuchyňkou, což
+                umožňuje hostům připravovat vlastní jídlo.<br />
+                <br />
+                Mnoho apartmánů nabízí balkonky nebo terasy s výhledem na okolní
+                přírodu. Kapacita se pohybuje od malých studií pro dva až po
+                velké apartmány pro rodiny či skupiny přátel.
+              </p>
+              <h3>Lázeňské a wellness hotely</h3>
+              <p>
+                Luhačovice jsou proslulé svými léčivými prameny a lázeňskými
+                procedurami. Lázeňské hotely nabízejí komplexní služby včetně
+                ubytování, stravování a léčebných procedur pod jednou střechou.
+              </p>
+              <h4>Populární hotely (h4 article):</h4>
+              <ul>
+                <li>
+                  <a href="#">Lázeňský hotel Morava</a>
+                </li>
+                <li>
+                  <a href="#">Wellness hotel Pohoda</a>
+                </li>
+                <li>
+                  <a href="#">Hotel Niva</a>
+                </li>
+              </ul>
+              <p>
+                yto hotely často disponují vlastními bazény, saunami a fitness
+                centry. Nabízejí různé wellness balíčky, masáže a kosmetické
+                procedury. Jsou ideální volbou pro ty, kteří hledají relaxaci a
+                ozdravný pobyt.
+              </p>
+              <h3>Umístění a dopravní dostupnost</h3>
+              <p>
+                Luhačovice nabízí různé možnosti ubytování s ohledem na polohu a
+                snadný příjezd. Návštěvníci si mohou vybrat mezi rušnějším
+                centrem a klidnějšími okrajovými částmi.
+              </p>
+              <h4>Ubytování v centru (h4)</h4>
+              <p>
+                Ubytování v centru Luhačovic poskytuje snadný přístup k hlavním
+                atrakcím. Hotely a penziony jsou v pěší vzdálenosti od kolonády,
+                léčebných pramenů a lázeňských domů.
+                <br />
+                <br />
+                Návštěvníci ocení blízkost restaurací, kaváren a obchodů.
+                Centrální poloha je ideální pro ty, kteří chtějí být v srdci
+                lázeňského dění.
+                <br />
+                <br />
+                Některé hotely v centru nabízí vlastní wellness centra a léčebné
+                procedury přímo v budově.
+              </p>
+              <h4>Ubytování mimo centrum a u přehrady (h4)</h4>
+              <p>
+                Ubytovací zařízení na okraji Luhačovic poskytují klidnější
+                prostředí. Jsou obklopena zelení a nabízí výhledy na okolní
+                přírodu.
+                <br />
+                <br />
+                Tyto lokality jsou vhodné pro relaxaci a odpočinek od městského
+                ruchu. Hosté mohou využít procházky v přírodě přímo od
+                ubytování.
+                <br />
+                <br />
+                Většina hotelů a penzionů v této oblasti nabízí vlastní
+                parkoviště. Do centra se lze snadno dostat pěšky nebo místní
+                dopravou.
+              </p>
+              <h3>Typy ubytování v Luhačovicích</h3>
+              <p>
+                Luhačovice nabízí širokou škálu ubytovacích možností pro různé
+                typy návštěvníků. Od rodinných apartmánů po romantické pokoje
+                pro páry či prostorné penziony pro skupiny.
+              </p>
+              <h4>Rodinné ubytování</h4>
+              <p>
+                Rodiny s dětmi ocení prostorné apartmány a penziony s vybavenou
+                kuchyní. Mnoho zařízení nabízí dětská hřiště a herny pro zábavu
+                nejmenších.
+                <br />
+                <br />
+                Některé hotely poskytují rodinné pokoje s oddělenými ložnicemi.
+                To umožňuje rodičům soukromí, zatímco děti mají vlastní prostor.
+                <br />
+                <br />
+                Prázdninové domy a vily jsou ideální pro větší rodiny nebo více
+                rodin cestujících společně. Nabízejí dostatek místa a často i
+                zahradu či terasu.
+              </p>
+              <h4>Ubytování pro páry</h4>
+              <p>
+                Páry hledající romantický pobyt mohou zvolit
+                <a href="#"> luxusní wellness hotely.</a>
+                Ty nabízejí relaxační procedury, privátní vířivky a romantické
+                večeře.
+                <br />
+                <br />
+                Malé rodinné penziony poskytují intimní atmosféru a osobní
+                přístup. Často se nacházejí v klidných lokalitách, ideálních pro
+                nerušený odpočinek.
+                <br />
+                <br />
+                Apartmány v centru města jsou vhodné pro páry, které chtějí být
+                blízko restaurací a kaváren. Umožňují větší nezávislost než
+                klasické hotelové pokoje.
+              </p>
+              <h4>Ubytování pro skupiny a firemní klientelu</h4>
+              <p>
+                Pro větší skupiny přátel či kolegy jsou k dispozici penziony s
+                několika pokoji. Ty často nabízejí společné prostory jako kuchyň
+                či obývací pokoj.
+                <br />
+                <br />
+                Rekreační střediska poskytují ubytování pro školní výlety či
+                firemní akce. Mají velké jídelny a konferenční místnosti pro
+                skupinové aktivity.
+                <br />
+                <br />
+                Pronájem celého domu je populární volbou pro oslavy a rodinná
+                setkání. Nabízí soukromí a možnost společného trávení času.
+              </p>
+              <h3>Typy ubytování v Luhačovicích</h3>
+              <p>
+                Luhačovice nabízí ubytování v různých cenových kategoriích.
+                Návštěvníci si mohou vybrat z ekonomických variant i luxusních
+                apartmánů podle svého rozpočtu a preferencí.
+              </p>
+              <h4>Levné ubytování v Luhačovicích</h4>
+              <p>
+                <b> Penziony a ubytovnyx </b>
+                v Luhačovicích poskytují cenově dostupné možnosti. Ceny se
+                pohybují od 500 Kč za noc na osobu. Mnoho zařízení nabízí slevy
+                mimo sezónu nebo při delších pobytech.
+                <br />
+                <br />
+                <b> Kempy </b>
+                v okolí lázní jsou oblíbené u turistů s vlastním vybavením.
+                Poplatky za stan či karavan začínají na 150 Kč za noc.
+                <br />
+                <br />
+                Soukromé apartmány lze pronajmout od 800 Kč za noc pro dvě
+                osoby. Často zahrnují kuchyňku pro přípravu vlastních jídel.
+              </p>
+              <h4>Luxusní ubytování v Luhačovicích</h4>
+              <p>
+                Tříhvězdičkové hotely nabízejí komfortní pokoje od 1500 Kč za
+                noc. Většina zahrnuje snídani a přístup do wellness zóny.
+                <br />
+                <br />
+                Luxusní čtyřhvězdičkové rezorty poskytují nadstandardní služby.
+                Ceny začínají na 2500 Kč za noc. Nabízejí procedury, bazény a
+                další lázeňské vyžití.
+              </p>
+              <h4>Kdy je nejlepší doba pro návštěvu a rezervaci?</h4>
+              <p>
+                Doporučuje se rezervovat s předstihem, zejména v hlavní sezóně
+                od června do září.
+              </p>
+              <h3>Stravovací možnosti v ubytování</h3>
+              <p>
+                Luhačovice nabízejí pestrou paletu stravovacích možností. Mnoho
+                hotelů má vlastní restaurace s bohatou nabídkou místních i
+                mezinárodních pokrmů.
+                <br />
+                <br />
+                Populární jsou polopenze a plné penze, které hostům umožňují
+                plně se soustředit na odpočinek a lázeňské procedury. Snídaně
+                jsou často podávány formou bufetu s širokým výběrem teplých i
+                studených pokrmů.
+                <br />
+                <br />
+                Některá ubytovací zařízení nabízejí dietní menu nebo možnost
+                přípravy jídel dle specifických požadavků hostů. To ocení
+                zejména hosté s potravinovými alergiemi nebo speciálními
+                dietními potřebami.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- article end
+=========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-logo">
+              <img src="./images/footer-logo.png" alt="" />
+            </div>
+            <div class="footer__inner-row">
+              <div class="footer__inner-col">
+                <a href="#"> O Luhačovicích </a>
+                <a href="#">Co dělat a vidět </a>
+                <a href="#">Gastronomie</a>
+                <a href="#"> Adresář </a>
+                <a href="#">Wellness pobyty </a>
+              </div>
+              <div class="footer__inner-col">
+                <a href="#"> Ubytování</a>
+                <div class="footer__inner-links">
+                  <a href="#"> Hotely</a>
+                  <a href="#"> Apartmány </a>
+                  <a href="#"> Penziony </a>
+                  <a href="#"> Kempy </a>
+                </div>
+              </div>
+              <div class="footer__inner-col">
+                <a href="#"> Počasí </a>
+                <a href="#"> Webkamery </a>
+                <a href="#"> Kontakt </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <div class="copy">
+        <div class="auto__container">
+          <div class="copy__inner">
+            <div class="copy__inner-side">
+              <p>Server provozuje © ZLIN.CZ s.r.o.</p>
+              <div class="copy__inner-links">
+                <a href="#"> Inzerce a reklama </a>
+                <hr />
+                <a href="#"> Mapa stránek </a>
+                <hr />
+                <a href="#"> RSS kanál </a>
+                <hr />
+                <a href="#"> Ochrana osobních údajů a autorského díla </a>
+              </div>
+            </div>
+            <div class="copy__inner-text">
+              <p>Web od Alcedo Media</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer end
+    =========================================== -->
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="arrow-right" viewBox="0 96 960 960">
+        <path
+          d="m480 880.614-42.768-42.153 232.462-232.462H175.386v-59.998h494.308L437.232 313.539 480 271.386 784.614 576 480 880.614Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrow-long" viewBox="0 96 960 960">
+        <path
+          d="m561.923 802.153-42.153-43.384 152.77-152.77H171.924v-59.998H672.54l-152.77-152.77 42.153-43.384L788.076 576 561.923 802.153Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="searchIcon" viewBox="0 96 960 960">
+        <path
+          d="M781.692 919.076 530.461 667.845q-30 24.769-69 38.769t-80.692 14q-102.55 0-173.582-71.014t-71.032-173.537q0-102.524 71.014-173.601 71.014-71.076 173.538-71.076 102.523 0 173.6 71.032T625.384 476q0 42.846-14.385 81.846-14.385 39-38.385 67.846l251.231 251.231-42.153 42.153Zm-400.923-258.46q77.308 0 130.962-53.654Q565.385 553.308 565.385 476q0-77.308-53.654-130.962-53.654-53.654-130.962-53.654-77.308 0-130.962 53.654Q196.154 398.692 196.154 476q0 77.308 53.653 130.962 53.654 53.654 130.962 53.654Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="minus" viewBox="0 96 960 960" fill="currentColor">
+        <path d="M200 616v-80h560v80H200Z" />
+      </symbol>
+      <symbol id="add" viewBox="0 96 960 960" fill="currentColor">
+        <path d="M440 856V616H200v-80h240V296h80v240h240v80H520v240h-80Z" />
+      </symbol>
+      <symbol id="chevronBot" viewBox="0 96 960 960" fill="currentColor">
+        <path d="M480 711 240 471l56-56 184 184 184-184 56 56-240 240Z" />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/swiper.js"></script>
+    <script src="./js/easypick.js"></script>
+    <script src="./js/steps.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/rangeSlider.js"></script>
+    <script src="./js/modals.js"></script>
+  </body>
+</html>

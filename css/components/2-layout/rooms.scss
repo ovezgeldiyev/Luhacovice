@@ -1,0 +1,478 @@
+.rooms {
+  padding: 130px 0;
+  &__inner {
+    &-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 45px;
+    }
+    &-title {
+      width: calc(50% - 15px);
+      h6 {
+        margin-bottom: 30px;
+      }
+    }
+    &-text {
+      width: calc(50% - 15px);
+      max-width: 540px;
+      text-align: end;
+      p {
+        font-family: $futuraBook;
+        color: #373737;
+        a {
+          text-decoration: underline;
+          font-family: $futuraDemi;
+          color: $primary;
+        }
+      }
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+      .roomsItem {
+        width: calc(33.33% - 30px);
+        margin: 15px;
+      }
+    }
+    &-foot {
+      display: flex;
+      width: 100%;
+      padding-top: 40px;
+      .button {
+        width: 100%;
+        border: 1px solid #f4ebea;
+      }
+    }
+    &-slider {
+      margin: 0 -15px;
+      padding-bottom: 100px;
+    }
+    .swiper {
+      &-wrapper {
+        align-items: stretch !important;
+      }
+      &-slide {
+        height: unset !important;
+        &-visible {
+          opacity: 1;
+          .roomsItem {
+            opacity: 1 !important;
+          }
+        }
+        .roomsItem {
+          height: 100%;
+          opacity: 0.5;
+        }
+      }
+      &-buttons {
+        button {
+          width: 50px;
+          height: 50px;
+          position: absolute;
+          z-index: 11;
+          background-color: $white;
+          cursor: pointer;
+          top: unset;
+          bottom: 0;
+          transform: translate(0);
+          transition: 0.3s ease;
+          border: 1px solid $primary;
+          border-radius: 50%;
+          &.swiper-button {
+            &-prev {
+              left: unset;
+              right: calc(50% + 70px);
+              &::before {
+                transform: translate(-50%, -50%) scaleX(-1);
+              }
+            }
+            &-next {
+              right: unset;
+              left: calc(50% + 70px);
+            }
+          }
+          &:hover {
+            opacity: 1;
+            background-color: $primary;
+            &::before {
+              background: url("../images/icons/slider-arrow-white.svg");
+              background-repeat: no-repeat;
+              background-size: contain;
+              background-position: center;
+            }
+          }
+          &::before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            content: "";
+            background: url("../images/icons/slider-arrow.svg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: center;
+            transform: translate(-50%, -50%);
+            opacity: 1 !important;
+          }
+          &::after {
+            display: none;
+          }
+        }
+      }
+      &-pagination {
+        bottom: 0 !important;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        &-bullet {
+          width: 12px;
+          height: 12px;
+          border-radius: 50%;
+          border: 2px solid #e4cbc1;
+          transition: 0.3s ease;
+          background-color: $white;
+          margin: 0 5px !important;
+          display: block;
+          opacity: 1;
+          &-active {
+            border-color: $primary;
+            background-color: $primary;
+          }
+        }
+      }
+    }
+    .slick {
+      &-list {
+        overflow: visible;
+        padding: 0 !important;
+      }
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        height: unset !important;
+        opacity: 0.5;
+        transition: 0.3s ease;
+        pointer-events: none;
+      }
+      &-active {
+        opacity: 1;
+        pointer-events: all;
+      }
+      &-arrow {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        z-index: 3;
+        background-color: $white;
+        cursor: pointer;
+        top: unset;
+        bottom: 0;
+        transform: translate(0);
+        transition: 0.3s ease;
+        border: 1px solid $primary;
+        border-radius: 50%;
+        &.slick-disabled {
+          opacity: 0.3 !important;
+          pointer-events: none;
+        }
+        &:hover {
+          opacity: 1;
+          background-color: $primary;
+          &::before {
+            background: url("../images/icons/slider-arrow-white.svg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: center;
+          }
+        }
+        &::before {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 100%;
+          height: 100%;
+          content: "";
+          background: url("../images/icons/slider-arrow.svg");
+          background-repeat: no-repeat;
+          background-size: contain;
+          background-position: center;
+          transform: translate(-50%, -50%);
+          opacity: 1 !important;
+        }
+      }
+      &-prev {
+        left: unset;
+        right: calc(50% + 70px);
+        &::before {
+          transform: translate(-50%, -50%) scaleX(-1);
+        }
+      }
+      &-next {
+        right: unset;
+        left: calc(50% + 70px);
+      }
+      &-dots {
+        bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        li {
+          width: 12px;
+          height: 12px;
+          &.slick-active {
+            button {
+              border-color: $primary;
+              background-color: $primary;
+            }
+          }
+          button {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 2px solid #e4cbc1;
+            transition: 0.3s ease;
+            background-color: $white;
+            padding: 0;
+            &::before {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+    h2 {
+      font-weight: 400;
+      color: $primary;
+      font-family: $titleFont;
+      b {
+        font-weight: 700;
+      }
+    }
+  }
+  &Item {
+    margin: 0 15px;
+    display: flex !important;
+    flex-direction: column;
+    background-color: $white;
+    border: 1px solid #f4ebea;
+    transition: 0.3s ease;
+    &:hover {
+      box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.15);
+      border-color: transparent;
+    }
+    &__tag {
+      font-size: 15px;
+      line-height: 100%;
+      font-family: $futuraBook;
+      font-weight: 400;
+      padding: 14px 16px;
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: $primary;
+      color: $white;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      z-index: 1;
+    }
+    &__image {
+      width: 100%;
+      overflow: hidden;
+      padding-bottom: 66.6%;
+      cursor: pointer;
+      position: relative;
+      &:hover {
+        opacity: 1;
+        img {
+          transform: scale(1.1);
+        }
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__content {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 30px 30px 30px;
+      text-align: center;
+    }
+    h3 {
+      margin-bottom: 20px;
+      color: $primary;
+      font-family: $titleFont;
+      font-weight: 700;
+      a {
+        color: inherit;
+        &:hover {
+          text-decoration: underline;
+          opacity: 1;
+        }
+      }
+    }
+    p {
+      color: $main;
+      font-weight: 300;
+      margin-bottom: 40px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    .button {
+      width: 100%;
+      margin: auto 0 0 0;
+    }
+  }
+  .HeroCalendar {
+    width: 100%;
+    max-width: unset;
+  }
+}
+// 1380px
+@mixin rooms-xxxlg-xxxxlg {
+  .rooms {
+    padding: 90px 0;
+    &__inner {
+      &-row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -10px;
+        .roomsItem {
+          margin: 10px;
+          width: calc(33.3% - 20px);
+        }
+      }
+      &-slider {
+        margin: 0 -10px;
+        padding-bottom: 80px;
+      }
+    }
+    &Item {
+      margin: 0 10px;
+    }
+  }
+}
+// 1180px
+@mixin rooms-xlg-xxlg {
+  .rooms {
+    padding: 70px 0;
+    &__inner {
+      &-title {
+        h6 {
+          margin-bottom: 20px;
+        }
+      }
+    }
+    &Item {
+      &__content {
+        padding: 20px;
+      }
+      p {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 930px
+@mixin rooms-md-lg {
+  .rooms {
+    padding: 50px 0;
+    &__inner {
+      &-row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -10px;
+        .roomsItem {
+          width: calc(50% - 20px);
+          margin: 10px;
+        }
+      }
+      &-top {
+        margin-bottom: 30px;
+        flex-direction: column;
+      }
+      &-title {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+      &-text {
+        width: 100%;
+        max-width: unset;
+        text-align: start;
+      }
+    }
+  }
+}
+// 540px
+@mixin rooms-xsm-sm {
+  .rooms {
+    padding: 40px 0;
+    &__inner {
+      &-row {
+        flex-direction: column;
+        margin: 0;
+        .roomsItem {
+          width: 100%;
+          margin: 0 0 20px 0;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+      &-foot {
+        padding-top: 30px;
+        .button {
+          font-size: 12px;
+          padding: 16px 10px;
+          text-align: center;
+        }
+      }
+      &-slider {
+        padding-bottom: 40px;
+      }
+      .swiper {
+        &-buttons {
+          display: none !important;
+        }
+        &-pagination {
+          height: unset;
+          bottom: 0;
+          &-bullet {
+            width: 10px;
+            height: 10px;
+          }
+        }
+      }
+      .slick {
+        &-arrow {
+          display: none !important;
+        }
+        &-dots {
+          bottom: 0;
+          li {
+            width: 10px;
+            height: 10px;
+          }
+        }
+      }
+    }
+    &Item {
+      &__tag {
+        font-size: 14px;
+        padding: 12px 14px;
+      }
+    }
+  }
+}

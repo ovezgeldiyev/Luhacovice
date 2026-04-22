@@ -1,0 +1,142 @@
+.rests {
+  padding: 60px 0 110px;
+  &.last {
+    padding: 100px 0 115px;
+  }
+  &__inner {
+    &-title {
+      margin-bottom: 40px;
+      h2,
+      h3 {
+        color: $primary;
+        font-family: $titleFont;
+      }
+      h6 {
+        margin-bottom: 20px;
+      }
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 30px);
+    margin: 15px;
+    padding: 40px;
+    border: 1px solid #f4ebea;
+    &__title {
+      margin-bottom: 24px;
+      h3 {
+        margin-bottom: 15px;
+        color: $primary;
+        font-family: $titleFont;
+        font-weight: 700;
+      }
+      p {
+        color: $main;
+        font-weight: 300;
+      }
+    }
+    &__content {
+      p {
+        font-family: $futuraBook;
+        color: #333333;
+      }
+    }
+  }
+}
+// 1380px
+@mixin rests-xxxlg-xxxxlg {
+  .rests {
+    padding: 50px 0 90px;
+    &.last {
+      padding: 70px 0 90px;
+    }
+    &__inner {
+      &-row {
+        margin: 0 -10px;
+      }
+    }
+    &Item {
+      margin: 10px;
+      width: calc(33.3% - 20px);
+      padding: 30px;
+    }
+  }
+}
+// 1180px
+@mixin rests-xlg-xxlg {
+  .rests {
+    padding: 35px 0 70px;
+    &.last {
+      padding: 60px 0 70px;
+    }
+    &__inner {
+      &-row {
+        margin: 0 -6px;
+      }
+      &-title {
+        margin-bottom: 30px;
+      }
+    }
+    &Item {
+      margin: 6px;
+      width: calc(33.3% - 12px);
+      padding: 20px;
+      &__title {
+        margin-bottom: 16px;
+      }
+      h3 {
+        margin-bottom: 10px;
+      }
+    }
+  }
+}
+// 930px
+@mixin rests-md-lg {
+  .rests {
+    padding: 25px 0 50px;
+    &.last {
+      padding: 40px 0 50px;
+    }
+    &__inner {
+      &-row {
+        margin: 0 -10px;
+      }
+    }
+    &Item {
+      margin: 10px;
+      width: calc(50% - 20px);
+      padding: 20px;
+    }
+  }
+}
+// 650px
+@mixin rests-sm-md-extra {
+  .rests {
+    padding: 20px 0 40px;
+    &.last {
+      padding: 35px 0 40px;
+    }
+    &__inner {
+      &-title {
+        h6 {
+          margin-bottom: 10px;
+        }
+      }
+      &-row {
+        margin: 0;
+        flex-direction: column;
+      }
+    }
+    &Item {
+      margin: 0 0 15px 0;
+      width: 100%;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}

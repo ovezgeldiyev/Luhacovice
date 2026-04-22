@@ -1,0 +1,155 @@
+.banner {
+  background: #f8f2f0;
+  max-width: 1800px;
+  margin: 0 auto;
+  &__inner {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+  &Item {
+    position: relative;
+    width: 100%;
+    max-width: 970px;
+    &.port {
+      height: 100%;
+      padding: 14px 78px;
+      background-color: #f8f2f0;
+      margin: 10px;
+      width: calc(100% - 20px);
+      display: flex;
+      align-items: center;
+      .bannerItem {
+        &__image {
+          padding-bottom: 200%;
+        }
+        &__text {
+          right: calc(100% - 50px);
+        }
+      }
+    }
+    &.ex {
+      width: 95%;
+      max-width: 690px;
+      margin: 0 auto 40px;
+      .bannerItem {
+        &__image {
+          padding-bottom: 13%;
+        }
+      }
+    }
+    &__image {
+      display: flex;
+      width: 100%;
+      position: relative;
+      padding-bottom: 28%;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    &__text {
+      position: absolute;
+      top: 50%;
+      right: calc(100% + 20px);
+      transform: translateY(-50%) scale(-1);
+      font-family: $mainFont;
+      letter-spacing: 0.1em;
+      font-size: 16px;
+      font-weight: 300;
+      line-height: 100%;
+      color: #a0a0a0;
+      writing-mode: vertical-lr;
+      white-space: nowrap;
+    }
+  }
+}
+// 1380px
+@mixin banner-xxxlg-xxxxlg {
+  .banner {
+    &Item {
+      &.port {
+        padding: 14px 50px;
+        .bannerItem {
+          &__text {
+            right: calc(100% - 30px);
+          }
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin banner-md-lg {
+  .banner {
+    &__inner {
+      padding: 24px 6px;
+    }
+    &Item {
+      &.port {
+        padding: 10px 35px;
+        margin: 5px;
+        width: calc(100% - 10px);
+        .bannerItem {
+          &__text {
+            right: calc(100% - 24px);
+          }
+        }
+      }
+      &__text {
+        right: calc(100% + 8px);
+        font-size: 14px;
+        line-height: 100%;
+      }
+    }
+  }
+}
+// 750px
+@mixin banner-sm-md {
+  .banner {
+    &Item {
+      &.port {
+        padding: 15px 70px;
+        height: unset;
+        margin: 15px auto 0;
+        width: 100%;
+        max-width: 500px;
+        .bannerItem {
+          &__text {
+            right: calc(100% - 40px);
+          }
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin banner-xsm-sm {
+  .banner {
+    &__inner {
+      padding: 20px 0;
+    }
+    &Item {
+      &.ex {
+        margin-bottom: 20px;
+      }
+      &.port {
+        padding: 15px 30px;
+        margin: 10px auto 0;
+        .bannerItem {
+          &__text {
+            right: calc(100% - 18px);
+          }
+        }
+      }
+      &__text {
+        right: calc(100% + 3px);
+        font-size: 11px;
+      }
+    }
+  }
+}

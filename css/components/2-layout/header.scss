@@ -1,0 +1,473 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 15;
+  border-bottom: 1px solid rgba(#eaecee, 0.2);
+  background-color: rgba($black, 0.15);
+  &Top {
+    background-color: rgba($black, 0.35);
+    &__inner {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 11px 0;
+      a {
+        font-size: 14px;
+        line-height: 100%;
+        display: flex;
+        align-items: center;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: $white;
+        &:hover {
+          opacity: 1;
+          b {
+            text-decoration: underline;
+          }
+        }
+        span {
+          width: 22px;
+          height: 22px;
+          margin-right: 8px;
+          display: flex;
+          img {
+            width: 100%;
+          }
+        }
+        b {
+          font-weight: 500;
+        }
+      }
+      hr {
+        height: 24px;
+        width: 1px;
+        background-color: $white;
+        opacity: 0.2;
+        margin: 0 12px;
+      }
+    }
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    background-color: rgba($primary, 0.8);
+    border: unset;
+  }
+  &.active {
+    background-color: rgba($primary, 0.8);
+    border: unset;
+  }
+  &.new {
+    background-color: rgba($primary, 0.8);
+    border: unset;
+  }
+  &.dark {
+    background-color: $primary !important;
+    border-color: transparent;
+    &::before {
+      opacity: 0;
+    }
+    &::after {
+      opacity: 1;
+    }
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 320px;
+      opacity: 1;
+      &:hover {
+        opacity: 1;
+      }
+      img {
+        width: 100%;
+      }
+    }
+    &-side {
+      display: flex;
+      align-items: center;
+      align-self: center;
+    }
+    &-search {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 14px;
+      height: 100%;
+      background-color: transparent;
+      margin-left: 20px;
+      color: $white;
+      cursor: pointer;
+      &:hover {
+        opacity: 1;
+        span {
+          svg {
+            color: #c38b75;
+          }
+        }
+      }
+      span {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        svg {
+          width: 130%;
+          height: 130%;
+          color: $white;
+          transition: 0.2s ease;
+        }
+      }
+    }
+    &-call {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 18px 4px;
+      span {
+        width: 26px;
+        height: 26px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        svg {
+          width: 140%;
+          height: 140%;
+          transition: 0.2s ease;
+          color: $white;
+        }
+      }
+    }
+    &-text {
+      display: none;
+    }
+    .button {
+      margin-left: 25px;
+    }
+  }
+  &Search {
+    position: fixed;
+    top: 166px;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 166px);
+    z-index: 9;
+    background: rgba($color: #000000, $alpha: 0.4);
+    z-index: 92;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s ease;
+    &.low {
+      top: 117px;
+      height: calc(100% - 117px);
+    }
+    &.active {
+      opacity: 1;
+      pointer-events: all;
+      .headerSearch__inner {
+        padding: 50px 0 80px;
+        opacity: 1;
+        max-height: 500px;
+        overflow: visible;
+        pointer-events: all;
+      }
+    }
+    &__inner {
+      position: absolute;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      background-color: $white;
+      transition: 0.4s ease;
+      max-height: 0;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 99;
+      &-form {
+        padding: 65px 0;
+        position: relative;
+        width: 80%;
+        max-width: 830px;
+        margin: 0 auto;
+        & > span {
+          display: block;
+          font-size: 14px;
+          line-height: 20px;
+          font-weight: 500;
+          font-family: $mainFont;
+          color: $primary;
+          position: absolute;
+          top: 0;
+          right: 0;
+          text-align: end;
+          padding-left: 26px;
+          cursor: pointer;
+          transition: 0.2s ease;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+          &:hover {
+            color: $main;
+            &::before {
+              background-color: $main;
+            }
+            &::after {
+              background-color: $main;
+            }
+          }
+          &::before {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 15px;
+            height: 2px;
+            background-color: $primary;
+            content: "";
+            transform: translateY(-40%) rotate(-45deg);
+            transition: 0.2s ease;
+          }
+          &::after {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 15px;
+            height: 2px;
+            background-color: $primary;
+            content: "";
+            transform: translateY(-40%) rotate(45deg);
+            transition: 0.2s ease;
+          }
+        }
+      }
+      &-row {
+        display: flex;
+        justify-content: space-between;
+      }
+      label {
+        display: block;
+        margin-bottom: 25px;
+        font-size: 23px;
+        line-height: 28px;
+        color: $primary;
+        font-family: $futuraDemi;
+      }
+      .input {
+        width: calc(60% - 15px);
+        input {
+          font-family: $mainFont;
+          font-weight: 400;
+          color: $black2;
+          background-color: $white;
+          border-color: rgb(233, 235, 241);
+        }
+      }
+      .button {
+        width: calc(40% - 15px);
+        padding: 24px 10px;
+        font-size: 14px;
+        line-height: 18px;
+        background-color: $primary;
+        color: $white;
+        &:hover {
+          opacity: 1;
+          background-color: $main;
+        }
+        span {
+          width: 20px;
+          height: 20px;
+          margin: 0 10px 0 0 !important;
+          svg {
+            color: $white;
+          }
+        }
+      }
+    }
+  }
+}
+// 1600px
+@mixin header-xxxxlg-xxxxxlg {
+  .header {
+    &__inner {
+      &-logo {
+        width: 280px;
+      }
+    }
+    &Search {
+      top: 150px;
+      height: calc(100% - 150px);
+    }
+  }
+}
+// 1380px
+@mixin header-xxxlg-xxxxlg {
+  .header {
+    &__inner {
+      &-logo {
+        width: 220px;
+      }
+    }
+    &Search {
+      top: 140px;
+      height: calc(100% - 140px);
+      &.active {
+        .headerSearch__inner {
+          padding: 40px 0 30px;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &__inner {
+      &-logo {
+        width: 200px;
+      }
+    }
+    &Search {
+      &__inner {
+        &-form {
+          padding: 40px 0;
+        }
+        .input {
+          width: calc(65% - 8px);
+          input {
+            padding: 18px 24px;
+          }
+        }
+        .button {
+          width: calc(35% - 8px);
+          padding: 20px 10px;
+        }
+        label {
+          margin-bottom: 18px;
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    &.active {
+      background-color: $primary;
+    }
+    &.sticky {
+      background-color: $primary;
+    }
+    &Top {
+      display: none;
+    }
+    &Search {
+      top: 82.48px;
+      height: calc(100% - 82.48px);
+      &__inner {
+        &-form {
+          width: calc(100% - 60px);
+        }
+      }
+    }
+    &__inner {
+      padding: 20px 0;
+      &-logo {
+        width: 180px;
+      }
+      &-text {
+        display: block;
+        font-size: 16px;
+        line-height: 22px;
+        text-transform: uppercase;
+        color: $white;
+        letter-spacing: 0.8px;
+        font-family: $mainFont;
+        margin-right: 20px;
+        transition: 0.3s ease;
+      }
+      &-search {
+        padding: 10px;
+        margin: 0 15px 0 0;
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &.hide {
+      opacity: 0;
+      visibility: hidden;
+    }
+    &__inner {
+      padding: 16px 0;
+      &-logo {
+        width: 150px;
+      }
+      &-text {
+        display: none;
+      }
+      .burger {
+        width: 30px;
+        height: 30px;
+        &::before {
+          height: 2px;
+        }
+        span {
+          height: 2px;
+        }
+        &::after {
+          height: 2px;
+        }
+      }
+    }
+    &Search {
+      top: 74px;
+      height: calc(100% - 74px);
+      &__inner {
+        &-form {
+          width: calc(100% - 40px);
+          padding: 40px 0 20px;
+        }
+        &-row {
+          flex-direction: column;
+        }
+        label {
+          font-size: 18px;
+        }
+        .input {
+          width: 100%;
+          margin-bottom: 20px;
+          input {
+            padding: 16px 20px;
+            font-size: 16px;
+          }
+        }
+        .button {
+          width: 100%;
+          padding: 20px;
+        }
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

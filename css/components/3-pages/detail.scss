@@ -1,0 +1,922 @@
+.detail {
+  padding: 50px 0;
+  &.ex {
+    padding: 0;
+    .detail {
+      &__inner {
+        padding: 50px 0 80px;
+        border-bottom: 1px solid #e3e3e3;
+      }
+    }
+  }
+  &.last {
+    padding: 50px 0 100px;
+  }
+  &__inner {
+    &-tag {
+      font-size: 15px;
+      line-height: 100%;
+      font-family: $futuraBook;
+      font-weight: 400;
+      padding: 14px 16px;
+      background-color: $primary;
+      color: $white;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      z-index: 1;
+      margin-bottom: 30px;
+      display: inline-flex;
+    }
+    &-title {
+      margin-bottom: 40px;
+      &.sm {
+        max-width: 860px;
+        p {
+          color: #333333;
+        }
+      }
+      &.base {
+        p {
+          a {
+            font-family: $futuraBook;
+            text-decoration: unset;
+          }
+        }
+      }
+      h6 {
+        margin-bottom: 24px;
+      }
+      h1,
+      h2 {
+        margin-bottom: 18px;
+      }
+      p {
+        color: $main;
+        font-family: $futuraBook;
+        a {
+          font-family: $mainFont;
+          font-weight: 300;
+          color: $primary;
+          text-decoration: underline;
+        }
+        b {
+          color: $primary;
+          font-family: $futuraDemi;
+        }
+      }
+    }
+    &-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -5px 25px;
+      .button {
+        margin: 5px;
+        border: 1px solid #f4ebea;
+      }
+    }
+    &-row {
+      display: flex;
+      justify-content: space-between;
+      margin: 0 -10px 30px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+      &.sm {
+        justify-content: space-between;
+        .detail {
+          &__inner {
+            &-col {
+              width: calc(33.3% - 5px);
+              padding-top: 10px;
+              max-width: 460px;
+            }
+          }
+        }
+      }
+    }
+    &-col {
+      width: 33.3%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    &-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    &-content {
+      width: calc(66.6% - 10px);
+    }
+    &-side {
+      width: calc(33.3% - 10px);
+    }
+    &-text {
+      margin-bottom: 40px;
+      max-width: 860px;
+      &:last-child {
+        margin: 0;
+      }
+      h2,
+      h3,
+      h4 {
+        margin-bottom: 30px;
+        font-weight: 700;
+        font-family: $titleFont;
+        color: $primary;
+        span {
+          font-weight: 400;
+        }
+        &:last-child {
+          margin: 0;
+        }
+      }
+      p {
+        color: #333333;
+        font-weight: 400;
+        margin-bottom: 30px;
+        font-family: $futuraBook;
+        &:last-child {
+          margin: 0;
+        }
+        b {
+          font-weight: 500;
+          font-family: $futuraDemi;
+        }
+        a {
+          text-decoration: underline;
+          color: $primary;
+        }
+      }
+      & > ul {
+        padding-left: 70px;
+        margin-bottom: 30px;
+        li {
+          font-family: $mainFont;
+          font-weight: 500;
+          margin-bottom: 18px;
+          &:last-child {
+            margin: 0;
+          }
+          &::marker {
+            color: $main;
+          }
+          a {
+            color: $primary;
+            font-weight: 500;
+            position: relative;
+            &::before {
+              position: absolute;
+              bottom: 0;
+              left: 0;
+              width: 100%;
+              height: 1px;
+              content: "";
+              background-color: $primary;
+              opacity: 0.5;
+            }
+          }
+        }
+      }
+    }
+    &-map {
+      width: 100%;
+      padding-bottom: 50%;
+      position: relative;
+      margin-bottom: 50px;
+      &:last-child {
+        margin: 0;
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+  }
+  &Bullets {
+    margin-bottom: 50px;
+    &:last-child {
+      margin: 0;
+    }
+    ul {
+      display: flex;
+      flex-direction: column;
+      padding-left: 25px;
+      li {
+        list-style: disc;
+        font-family: $futuraBook;
+        margin-bottom: 8px;
+        &:last-child {
+          margin: 0;
+        }
+        &::marker {
+          color: $main;
+        }
+        b {
+          font-family: $futuraDemi;
+        }
+      }
+    }
+  }
+  &List {
+    display: flex;
+    margin-bottom: 50px;
+    padding-top: 10px;
+    &:last-child {
+      margin: 0;
+    }
+    &.big {
+      ul {
+        width: 100%;
+      }
+    }
+    ul {
+      width: 33.3%;
+      display: flex;
+      flex-direction: column;
+      margin: 0 !important;
+      padding: 0 !important;
+      li {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+        &:last-child {
+          margin: 0;
+        }
+        &.del {
+          span {
+            opacity: 0.5;
+          }
+          p {
+            opacity: 0.7;
+          }
+        }
+        span {
+          width: 28px;
+          height: 28px;
+          display: flex;
+          margin-right: 10px;
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+  &Schedule {
+    margin-bottom: 35px;
+    width: 100%;
+    &__row {
+      display: flex;
+      justify-content: space-between;
+      p {
+        width: 100px;
+        font-family: $mainFont;
+        font-weight: 500;
+        margin: 0 !important;
+        &:last-child {
+          font-family: $futuraBook;
+          font-weight: 400;
+          width: calc(100% - 110px);
+        }
+      }
+    }
+    &__foot {
+      padding-top: 30px;
+    }
+  }
+  &Image {
+    width: calc(100% - 20px);
+    margin: 10px;
+    height: calc(50% - 20px);
+    position: relative;
+    &.light {
+      border: 1px solid #f4ebea;
+    }
+    &.big {
+      width: calc(66.6% - 20px);
+      height: unset;
+      .detailImage {
+        &__inner {
+          padding-bottom: 67%;
+        }
+      }
+    }
+    &__inner {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      padding-bottom: 65%;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    .button {
+      position: absolute;
+      bottom: 20px;
+      z-index: 1;
+      right: 20px;
+      font-family: $futuraBook;
+      b {
+        font-family: $futuraDemi;
+        margin-right: 5px;
+      }
+    }
+  }
+  &Form {
+    width: 100%;
+    &__body {
+      background-color: #f8f2f0;
+      padding: 40px;
+    }
+    &__title {
+      color: $primary;
+      margin-bottom: 30px;
+      h3 {
+        margin-bottom: 10px;
+      }
+      p {
+        font-family: $futuraBook;
+      }
+    }
+    &__date {
+      display: flex;
+      border: 1px solid #f4ebea;
+      margin-bottom: 10px;
+      position: relative;
+    }
+    &__item {
+      display: flex;
+      width: 50%;
+      border-right: 1px solid #f4ebea;
+      &:last-child {
+        border: unset;
+      }
+      & > span {
+        left: unset;
+        right: 0;
+        width: 100%;
+      }
+      input {
+        width: 100%;
+        padding: 24px;
+        font-size: 19px;
+        font-family: $futuraBook;
+        color: #363636;
+      }
+    }
+    &__foot {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #f4ebea;
+      .button {
+        width: 100%;
+        border-bottom: 1px solid #f4ebea;
+        font-family: $futuraDemi;
+        font-size: 16px;
+        &:last-child {
+          border: unset;
+        }
+      }
+    }
+    &__button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      font-size: 16px;
+      line-height: 100%;
+      font-family: $futuraDemi;
+      color: $white;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: $primary;
+      cursor: pointer;
+      @include transition;
+      padding: 27px 16px;
+      margin-top: 35px;
+      span {
+        width: 22px;
+        height: 22px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 10px;
+        svg {
+          width: 100%;
+          height: 100%;
+          fill: $white;
+          transition: 0.3s ease;
+          color: #c38b75;
+        }
+      }
+      &:hover {
+        background-color: $main;
+      }
+    }
+    .HeroCalendar__dropdown {
+      display: block;
+      width: 100%;
+      border: 1px solid #f4ebea;
+      padding: 0;
+      &::before {
+        display: none;
+      }
+      &-title {
+        width: 100%;
+        background-color: $white;
+        padding: 24px;
+        position: relative;
+        &::before {
+          position: absolute;
+          top: 50%;
+          right: 30px;
+          width: 10px;
+          height: 10px;
+          content: "";
+          border-top: 2px solid $primary;
+          border-right: 2px solid $primary;
+          transform: translateY(-50%) rotate(135deg);
+        }
+        input {
+          width: 100%;
+          font-size: 19px;
+          font-family: $futuraBook;
+          color: #363636;
+          text-align: start;
+        }
+      }
+      &-content {
+        left: 50%;
+        width: 100%;
+        min-width: unset;
+        transform: translateX(-50%);
+        padding: 20px;
+      }
+    }
+  }
+  &Info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+    &__content {
+      width: calc(45% - 10px);
+      max-width: 610px;
+      padding: 40px;
+      background-color: #f8f2f0;
+      p {
+        font-family: $futuraBook;
+        color: #333333;
+        b {
+          font-family: $futuraDemi;
+          color: $primary;
+        }
+        a {
+          color: $primary;
+          text-decoration: underline;
+        }
+      }
+    }
+    &__image {
+      width: calc(55% - 10px);
+      max-width: 770px;
+      display: flex;
+      &-inner {
+        width: 100%;
+        position: relative;
+        padding-bottom: 66.6%;
+        img {
+          position: absolute;
+          top: 0;
+          left: 0;
+          @include fullImage;
+        }
+      }
+    }
+  }
+  &Card {
+    margin: 10px;
+    &__image {
+      border: 1px solid #ededed;
+      border-bottom: unset;
+      width: 100%;
+      padding-bottom: 72%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    &__tag {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: 0.05em;
+      font-family: $futuraBook;
+      text-transform: uppercase;
+      color: $primary;
+      background-color: #f8f2f0;
+      border: 1px solid #f4ebea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      z-index: 1;
+    }
+    &__button {
+      width: 100%;
+      font-family: $futuraDemi;
+      font-size: 16px;
+      line-height: 100%;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: $primary;
+      background-color: #f8f2f0;
+      border: 1px solid #f4ebea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 10px;
+      span {
+        width: 25px;
+        height: 25px;
+        display: flex;
+        margin-left: 12px;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+// 1380px
+@mixin detail-xxxlg-xxxxlg {
+  .detail {
+    &Form {
+      &__body {
+        padding: 24px;
+      }
+    }
+    &Card {
+      &__tag {
+        top: 15px;
+        left: 15px;
+      }
+      &__button {
+        letter-spacing: 0.04em;
+        font-size: 14px;
+        span {
+          width: 20px;
+          height: 20px;
+          margin-left: 10px;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin detail-xlg-xxlg {
+  .detail {
+    &.ex {
+      .detail {
+        &__inner {
+          padding: 50px 0;
+        }
+      }
+    }
+    &__inner {
+      &-title {
+        margin-bottom: 24px;
+      }
+      &-tag {
+        margin-bottom: 20px;
+      }
+    }
+    &Form {
+      &__body {
+        padding: 20px;
+      }
+      &__item {
+        input {
+          font-size: 16px;
+          padding: 20px;
+        }
+      }
+      &__button {
+        font-size: 13px;
+        padding: 21px 16px;
+        margin-top: 20px;
+        span {
+          width: 18px;
+          height: 18px;
+        }
+      }
+      &__foot {
+        .button {
+          padding: 20px !important;
+          span {
+            width: 22px;
+            height: 22px;
+          }
+        }
+      }
+      .HeroCalendar__dropdown {
+        &::before {
+          display: none;
+        }
+        &-title {
+          padding: 20px;
+          input {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+    &Info {
+      margin-bottom: 50px;
+      &__content {
+        padding: 30px;
+      }
+    }
+    &Card {
+      &__tag {
+        font-size: 13px;
+      }
+      &__button {
+        letter-spacing: 0;
+        font-size: 12px;
+        padding: 18px 10px;
+      }
+    }
+  }
+}
+// 930px
+@mixin detail-md-lg {
+  .detail {
+    &__inner {
+      &-row {
+        margin: 0 -5px 30px;
+        &.sm {
+          flex-direction: column;
+          margin: 0 0 30px 0;
+          .detail {
+            &__inner {
+              &-col {
+                width: 100%;
+                padding-top: 0;
+                max-width: unset;
+              }
+            }
+            &Image {
+              &.big {
+                width: 100%;
+                margin-bottom: 30px;
+              }
+            }
+          }
+        }
+      }
+      &-main {
+        flex-direction: column;
+      }
+      &-content {
+        width: 100%;
+      }
+      &-side {
+        width: 100%;
+        order: -1;
+        margin-bottom: 30px;
+      }
+      &-text {
+        margin-bottom: 24px;
+        h2,
+        h3,
+        h4 {
+          margin-bottom: 20px;
+        }
+        p {
+          margin-bottom: 20px;
+        }
+        & > ul {
+          padding-left: 30px;
+          margin-bottom: 20px;
+          li {
+            margin-bottom: 10px;
+          }
+        }
+      }
+      &-map {
+        margin-bottom: 30px;
+      }
+    }
+    &List {
+      margin-bottom: 24px;
+      padding: 0;
+      ul {
+        li {
+          span {
+            width: 20px;
+            height: 20px;
+            margin-right: 6px;
+          }
+        }
+      }
+    }
+    &Image {
+      margin: 5px;
+      width: calc(100% - 10px);
+      height: calc(50% - 10px);
+      &.big {
+        width: calc(66.6% - 10px);
+      }
+      .button {
+        padding: 12px 20px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 12px;
+      }
+    }
+    &Info {
+      flex-direction: column;
+      &__content {
+        width: 100%;
+        max-width: unset;
+      }
+      &__image {
+        width: 100%;
+        order: -1;
+        max-width: unset;
+        margin-bottom: 30px;
+      }
+    }
+    &Card {
+      margin: 5px;
+      &__tag {
+        font-size: 11px;
+        padding: 8px 10px;
+      }
+      &__button {
+        letter-spacing: 0;
+        font-size: 10px;
+        padding: 14px 6px;
+        span {
+          width: 15px;
+          height: 15px;
+          margin-left: 5px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@mixin detail-sm-md {
+  .detail {
+    &__inner {
+      &-row {
+        flex-wrap: wrap;
+      }
+      &-col {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+      }
+    }
+    &Image {
+      margin: 5px;
+      width: calc(50% - 10px);
+      height: unset;
+      &.big {
+        width: calc(100% - 10px);
+      }
+    }
+    &Card {
+      margin: 5px;
+      width: calc(100% - 10px);
+      &__tag {
+        top: 20px;
+        left: 20px;
+        font-size: 14px;
+        padding: 10px 16px;
+      }
+      &__button {
+        letter-spacing: 0;
+        font-size: 14px;
+        padding: 18px 10px;
+        span {
+          width: 20px;
+          height: 20px;
+          margin-left: 10px;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin detail-xsm-sm {
+  .detail {
+    padding: 40px 0;
+    &.ex {
+      .detail {
+        &__inner {
+          padding: 40px 0;
+        }
+      }
+    }
+    &__inner {
+      &-title {
+        margin-bottom: 18px;
+        p {
+          b {
+            display: block;
+          }
+        }
+        h6 {
+          margin-bottom: 14px;
+        }
+      }
+      &-buttons {
+        margin-bottom: 18px;
+        .button {
+          font-size: 12px;
+          padding: 12px 14px;
+        }
+      }
+      &-tag {
+        font-size: 14px;
+        padding: 12px 14px;
+      }
+      &-row {
+        margin-bottom: 20px;
+      }
+      &-col {
+        flex-direction: column;
+      }
+    }
+    &Image {
+      width: calc(100% - 10px);
+      &.big {
+        width: calc(100% - 10px);
+      }
+    }
+    &Schedule {
+      margin-bottom: 20px;
+      &__row {
+        p {
+          width: 65px;
+          line-height: 160%;
+          &:last-child {
+            width: calc(100% - 70px);
+          }
+        }
+      }
+      &__foot {
+        padding-top: 20px;
+      }
+    }
+    &Bullets {
+      ul {
+        padding-left: 20px;
+      }
+    }
+    &List {
+      flex-direction: column;
+      ul {
+        width: 100%;
+        margin-bottom: 16px !important;
+        &:last-child {
+          margin: 0 !important;
+        }
+        li {
+          margin-bottom: 5px;
+          span {
+            width: 20px;
+            height: 20px;
+            margin-right: 6px;
+          }
+        }
+      }
+    }
+    &Info {
+      margin-bottom: 24px;
+      &__content {
+        padding: 20px;
+        p {
+          line-height: 120%;
+        }
+      }
+      &__image {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
